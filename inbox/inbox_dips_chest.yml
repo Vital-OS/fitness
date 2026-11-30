@@ -1,7 +1,8 @@
 name: inbox_dips_chest
-description: 'Proactively generated expert draft for: Brust-Dips'
+description: 'Recherchierter Dips-Wochenbeitrag: Belastungssteuerung und Fehlerkorrekturen; bestehender
+  Draft ohne Duplikat aktualisiert.'
 generated_at: '2026-11-06T03:45:06.161789+00:00'
-enriched_at: '2026-11-06T03:45:06.161789+00:00'
+enriched_at: '2026-11-30T07:50:58.749562+00:00'
 exercises:
 - name: Brust-Dips
   origin:
@@ -28,10 +29,10 @@ exercises:
   category: push
   movements:
   - elbow_extension
+  - shoulder_flexion
   - shoulder_adduction
-  - horizontal_adduction
   equipment:
-  - none (bodyweight exercise)
+  - parallel_bars
   primary_muscles:
   - 101_pectoralis_major
   - 401_triceps_brachii
@@ -42,37 +43,50 @@ exercises:
   - 105_serratus_anterior
   - 504_transverse_abdominis
   coaching_notes:
-  - Greife die Stangen mit gestreckten Armen und Schultern weg von den Ohren, die
-    Schulterblätter sind nach unten und hinten gezogen (leicht gepackt), bevor du
-    die Abwärtsbewegung startest.
-  - Neige den Oberkörper bewusst leicht nach vorne (ca. 20–30°) und lass die Knie
-    leicht gebeugt, damit der Brustmuskel den Hauptanteil der Arbeit übernimmt. Der
-    Ellenbogen zeigt dabei eher nach außen-hinten als eng am Körper.
-  - Senke dich kontrolliert ab, bis die Oberarme etwa parallel zum Boden sind oder
-    die Schultern leicht unter Brusthöhe liegen. Mehr Tiefe ist nur sinnvoll, wenn
-    die Schulter schmerzfrei und stabil bleibt.
-  - Drücke dich aus der Tiefe kraftvoll nach oben, ohne die Ellenbogen komplett durchzustrecken.
-    So bleibt die Spannung im Trizeps und in der Brust erhalten und die Gelenke werden
-    geschont.
-  - Halte den Rumpf während der gesamten Bewegung stabil angespannt, Beine locker
-    nach hinten, damit kein Schwung aus den Hüften entsteht.
-  - 'Atme beim Absenken ein und beim Drücken aus. Tempo bewusst kontrollieren: ca.
-    2–3 Sekunden nach unten, kurze Pause in der Tiefe, dann kraftvoll hoch.'
+  - Auf festen Parallelbarren mit geeignetem Aufstieg beginnen; Hände sicher schließen, Handgelenke unter
+    Last kontrollieren. Im oberen Stütz Ellbogen aktiv bis zur individuell verfügbaren Streckung führen,
+    nicht ruckartig überstrecken.
+  - Rumpf stabil und Beine ruhig halten. Eine leichte Vorneigung ist möglich, aber kein obligatorischer
+    Winkel und kein isolierender Brust-Schalter.
+  - Beim Absenken beugen die Ellbogen und die Schulter geht in Extension. Beim Aufdrücken Ellbogen strecken
+    und Oberarme aus der Extension zum Rumpf zurückführen. Keine maximal nach hinten-unten fixierten Schulterblätter
+    erzwingen.
+  - Tiefe individuell nach schmerzfreier, kontrollierter Schulterextension wählen. Oberarm parallel zum
+    Boden ist eine Orientierung, keine universelle Pflichtgrenze. Nicht federnd in die unterste Position
+    fallen.
+  - 'Praxisvorschlag: 2–3 Sätze à 5–8 kontrollierte Wiederholungen, 2–3 Wiederholungen in Reserve und
+    2–3 Minuten Pause; bei Bedarf mit Füßen oder Maschine unterstützen. Erst Wiederholungen stabilisieren,
+    dann Unterstützung verringern bzw. kleine Zusatzlast wählen. Keine Änderung von Tiefe und Last gleichzeitig.'
+  - 'Variantenbefund: In 13 erfahrenen Männern erforderte der Bench Dip mehr Schulterextension als Bar-/Ring-Dips.
+    Deshalb ist die Bank keine automatisch schulterfreundlichere Regression. Keine Verletzungsraten oder
+    Langzeit-Hypertrophie aus EMG ableiten. Quelle: McKenzie A, Crowley-McHattan Z, Meir R, Whitting J,
+    Volschenk W (2022): Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ? IJERPH 19(20):13211.
+    https://doi.org/10.3390/ijerph192013211'
+  - 'Ermüdungsbefund: 15 erfahrene Männer, ein Satz bis Erschöpfung; maximale Gelenkwinkel änderten sich
+    nicht signifikant, mehrere EMG-Spitzen stiegen. Kein Nachweis gleicher Sicherheit bei Anfängern oder
+    mehreren Sätzen bis Versagen. Quelle: McKenzie A, Crowley-McHattan Z, Meir R, Whitting J, Volschenk
+    W (2022): Fatigue Increases Muscle Activations but Does Not Change Maximal Joint Angles during the
+    Bar Dip. IJERPH 19(21):14390. https://doi.org/10.3390/ijerph192114390'
+  - 'Anatomiegrundlage: M. triceps brachii streckt das Ellbogengelenk; M. pectoralis major unterstützt
+    je nach Armstellung Flexion/Adduktion. Der lange Trizepskopf überquert zusätzlich die Schulter. Quelle:
+    OpenStax: Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+  - Vorhandene Wger-Zuordnung und Provenienz bleiben erhalten. Keine automatische Fusion mit ähnlich benannten
+    Yuhonas-Einträgen; Quellenentscheidungen bleiben beim Coach.
   common_errors:
-  - 'Zu aufrechter Oberkörper: Dann arbeitet der Trizeps stärker und die Brust wird
-    kaum belastet. Neige dich bewusst nach vorne.'
-  - 'Schultern kippen nach vorne oder ziehen Richtung Ohren: Das belastet das Schultergelenk
-    unnötig. Schultern aktiv nach unten und hinten halten.'
-  - 'Zu tiefes Absenken mit gedehnter Schulter, besonders bei eingeschränkter Beweglichkeit
-    oder Vorschädigung: Tiefe an die persönliche Schulterkapazität anpassen.'
-  - Ellenbogen zeigen seitlich nach außen statt nach hinten-außen; das erhöht die
-    Belastung auf Schulter und Sehnen.
-  - Ruckartiger Schwung aus den Hüften oder Beinen statt kontrollierter Bewegung.
-    Das reduziert den Reiz auf die Zielmuskulatur.
-  - 'Vollständiges Durchstrecken der Ellenbogen oben: Die Spannung geht verloren und
-    die Gelenke werden belastet. Oben leicht gebeugt beenden.'
-  - 'Zu schnelles Absenken ohne Kontrolle: Verletzungsrisiko steigt, der exzentrische
-    Reiz wird verschenkt.'
+  - 'Ellbogen oben absichtlich immer gebeugt: vollständige kontrollierte individuelle Streckung zulassen;
+    kein pauschaler Gelenkschutz durch Teilstreckung.'
+  - 'Zu großer oder unkontrollierter Tiefgang: Unterstützung erhöhen, Bewegungsumfang vorübergehend reduzieren
+    und den Umkehrpunkt ohne Federn kontrollieren.'
+  - 'Starkes Pendeln oder Beinschwung: Satz beenden, ruhig neu aufbauen und Last bzw. Wiederholungszahl
+    senken.'
+  - 'Vorneigung als starre Brust-Isolation behandeln: individuelle stabile Rumpflage wählen; Brust und
+    Trizeps bleiben gemeinsam beteiligt.'
+  - 'Schultergürtel maximal hinten-unten einklemmen oder im Stütz unkontrolliert einsinken: aktiv tragen,
+    natürliche koordinierte Scapulabewegung zulassen und Unterstützung nutzen.'
+  - 'Zusatzgewicht trotz verkürzter oder instabiler Wiederholungen: zunächst definierte Tiefe und Reserve
+    halten, erst danach steigern.'
+  - 'Stechender oder zunehmender Schulter-/Brustschmerz: Wiederholung abbrechen; anhaltende Beschwerden
+    abklären lassen.'
   wger_id: 194
   wger_muscle_ids:
     primary:
@@ -86,17 +100,19 @@ exercises:
   tags:
   - unreviewed
   - wger
+  - ci_enrichment
+  - weekly_catalog
+  - load_management
   original_description:
-  - Greife die Stangen an einer engen Stelle und drücke dich hoch. Strecke dabei die
-    Arme nicht ganz aus, dann bleiben während des gesamten Bewegungablaufs die Muskeln
-    immer unter Spannung. Beuge nun die Arme und gehe so tief wie möglich runter,
-    die Ellenbogen zeigen nach hinten. Du kannst an dieser Stelle einige Sekunden
-    bleiben, bevor du die Übung weitermachst.
+  - Greife die Stangen an einer engen Stelle und drücke dich hoch. Strecke dabei die Arme nicht ganz aus,
+    dann bleiben während des gesamten Bewegungablaufs die Muskeln immer unter Spannung. Beuge nun die
+    Arme und gehe so tief wie möglich runter, die Ellenbogen zeigen nach hinten. Du kannst an dieser Stelle
+    einige Sekunden bleiben, bevor du die Übung weitermachst.
   variations: []
   source: unreviewed
-  enriched_at: '2026-11-06T03:45:06.161789+00:00'
+  enriched_at: '2026-11-30T07:50:58.749562+00:00'
   schema_version: 2026-08-12.exercise-v1
   review_state:
     status: draft
     ai_reviewed: false
-    enriched_at: '2026-11-06T03:45:06.161789+00:00'
+    enriched_at: '2026-11-30T07:50:58.749562+00:00'
