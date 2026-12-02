@@ -1,0 +1,54 @@
+name: inbox_sumo_kreuzheben
+description: 'Neuer Inbox-Draft für: Sumo Kreuzheben'
+generated_at: '2026-12-02T00:49:29.543322+00:00'
+exercises:
+- exercise_id: sumo_kreuzheben
+  display_name: Sumo Kreuzheben
+  coaching_notes:
+  - 'Merge wger 630 + yuhonas Sumo_Deadlift: Quell-Primärmuskeln widersprechen sich (yuhonas
+    nur hamstrings, wger nur quads).'
+  - 'Biomechanik Escamilla: Sumo Last hinter Knieachse → mehr Kniestreck-/Quad-Moment als
+    Conventional; Hüftstrecker (Glutes+Hamstrings) bleiben zentral.'
+  - 'Ziel-Primärhierarchie: Glutes ≈ Quads > Hamstrings/Adduktoren — kein reiner Beinstrecker,
+    kein reiner Hamstring-Copy vom Conventional.'
+  - Variation zu expert Kreuzheben 080 (sumo_deadlift) verlinken; Equipment Langhantel; Kategorie
+    pull/hip_hinge.
+  wger_id: 630
+  yuhonas_id: Sumo_Deadlift
+  external_ids:
+    wger:
+    - 630
+    yuhonas:
+    - Sumo_Deadlift
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: merged_external
+    source_refs:
+      wger:
+      - '630'
+      yuhonas:
+      - Sumo_Deadlift
+  review_state:
+    status: draft
+    review_provider: manual
+    ai_reviewed: false
+  german: Sumo Kreuzheben
+  english: Sumo Deadlift
+  name: Sumo Kreuzheben
+  category: pull
+  equipment:
+  - barbell
+  tags:
+  - unreviewed
+  - github_issue
+  source: unreviewed
+  source_selection:
+    wger: 630
+    yuhonas: Sumo_Deadlift
+  coach_input: 'Merge-Auftrag wger 630 + yuhonas Sumo_Deadlift.
+
+    Konflikt: yuhonas primary nur hamstrings; wger primary nur quads.
+
+    Escamilla: Sumo mehr Quad-/Kniestreck-Moment; Glutes+Hamstrings bleiben zentral.
+
+    Ziel: Glutes ≈ Quads > Hamstrings/Adduktoren. Variation zu exercises/080.yml.'
