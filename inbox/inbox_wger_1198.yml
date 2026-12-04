@@ -1,0 +1,62 @@
+name: inbox_wger_1198
+description: 'Inbox-Draft: Ruderübungen im Variantenvergleich'
+generated_at: '2026-12-04T07:36:44Z'
+exercises:
+- exercise_id: wger_1198
+  display_name: Umgekehrtes Rudern an der festen Stange
+  german: Umgekehrtes Rudern an der festen Stange
+  category: pull
+  primary_muscles:
+  - 201_latissimus_dorsi
+  - 202b_trapezius_middle
+  secondary_muscles:
+  - 205_rhomboids
+  - 303_posterior_deltoid
+  - 402_biceps_brachii
+  - 403_brachialis
+  equipment:
+  - barbell
+  - rack
+  coaching_notes:
+  - Eine gegen Verschieben gesicherte Stange im Obergriff fassen. Füße aufstellen,
+    Arme lang lassen und Becken mit dem Brustkorb ausrichten.
+  - Brustbein zur Stange ziehen. Ellbogen beugen und Oberarme rückwärts führen; die
+    Schulterblätter dürfen beim Zug zur Wirbelsäule gleiten und sich beim Absenken
+    wieder voneinander entfernen.
+  - 'Hebelvergleich: Bei höherer Stange und steilerem Körperwinkel wird der Zug leichter.
+    Für vergleichbare Wiederholungen Stangenhöhe und Fußposition festhalten.'
+  - 'Fenwick, Brown & McGill (2009): Bei sieben Männern war die geschätzte Lendenwirbelsäulenlast
+    beim umgekehrten Rudern unter drei getesteten Rudervarianten am geringsten. Keine
+    Aussage über langfristiges Verletzungsrisiko. https://pubmed.ncbi.nlm.nih.gov/19197209/'
+  - 'Muskelrollen nach OpenStax, Anatomy and Physiology 2e, 11.5: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  wger_id: 1198
+  wger_muscle_ids:
+    primary:
+    - 1
+    - 12
+    secondary:
+    - 4
+    - 6
+    - 9
+  name: Umgekehrtes Rudern an der festen Stange
+  english: Inverted Row
+  stabilizers:
+  - 501_rectus_abdominis
+  - 603_gluteus_maximus
+  common_errors:
+  - 'Becken hängt im Zug durch: Stange höher einstellen und Brustkorb und Becken gemeinsam
+    anheben.'
+  - 'Kinn wird zur Stange geschoben: Kopf in Verlängerung des Rumpfs lassen und das
+    Brustbein als Ziel verwenden.'
+  - 'Schulterblätter bleiben hinten fixiert: beim Absenken kontrolliert nach vorn
+    gleiten lassen, ohne die Körperspannung zu verlieren.'
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  review_state:
+    status: draft
+    ai_reviewed: false
+  enriched_at: '2026-12-04T07:36:44Z'
