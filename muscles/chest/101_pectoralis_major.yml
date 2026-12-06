@@ -16,10 +16,13 @@ viz:
     - chest-upper-right
     - chest-lower-left
     - chest-lower-right
-origin: 'Pars clavicularis: vordere Fläche des medialen Drittels der Clavicula. Pars
-  sternocostalis: Vorderfläche des Sternums und Knorpel der 2.-6. Rippe. Pars abdominalis:
-  vorderes Blatt der Rektusscheide.'
+origin: 'Pars clavicularis: vordere Fläche des medialen Drittels der Clavicula. Pars sternocostalis: Vorderfläche
+  des Sternums und Knorpel der 2.-6. Rippe. Pars abdominalis: vorderes Blatt der Rektusscheide.'
 insertion: Crista tuberculi majoris des Humerus (Außenlippe des Sulcus intertubercularis).
 innervation: Nervus pectoralis lateralis (C5-C7), Nervus pectoralis medialis (C8-Th1).
-function: Primärer Agonist für die horizontale Adduktion des Arms, d.h. das Drücken
-  der Hantel nach oben und zur Körpermitte, sowie für die Flexion des Arms im Schultergelenk.
+function: 'Adduktion, Innenrotation und anteils-/stellungsabhängige Flexion des Humerus; sternokostale
+  Fasern können den zuvor flektierten Arm extendieren. Beim Barren-Dip gemeinsam mit Trizeps und vorderem
+  Deltoid beteiligt; Rumpfneigung isoliert den Brustmuskel nicht. Anatomie: OpenStax: Anatomy and Physiology
+  2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs;
+  Dip-Kontext: McKenzie A, Crowley-McHattan Z, Meir R, Whitting J, Volschenk W (2022): Bench, Bar, and
+  Ring Dips: Do Kinematics and Muscle Activity Differ? IJERPH 19(20):13211. https://doi.org/10.3390/ijerph192013211'
