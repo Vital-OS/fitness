@@ -10,3 +10,5 @@ viz:
   body_muscles:
     view: BACK
     ids: [traps-upper-left, traps-mid-left, traps-lower-left, traps-upper-right, traps-mid-right, traps-lower-right]
+function: >-
+  Die Pars transversa zieht die Scapula zur Wirbelsäule (Retraktion). Quelle: OpenStax, Anatomy and Physiology 2e, 11.5: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
