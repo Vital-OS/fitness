@@ -5,6 +5,10 @@ exercises:
 - exercise_id: sumo_kreuzheben
   display_name: Sumo Kreuzheben
   coaching_notes:
+  - 'Escamilla et al. (2000), 13 erfahrene Kraftsportler: Sumo und konventioneller Zug zeigten unterschiedliche Kinematik und Gelenkmomente; 3D-Modellierung war besonders für Sumo relevanter als 2D. Akute Laboranalyse, keine Aussage zu Verletzungsrisiko oder Langzeitanpassung. https://doi.org/10.1097/00005768-200007000-00013'
+  - 'Aufbau: breiter Stand nur so weit, dass Knie und Fußrichtung komfortabel zusammenpassen. Hüfte absenken, bis die Arme senkrecht greifen; Brustkorb und Becken stapeln, vor dem Abheben Druck gegen den Boden aufbauen.'
+  - 'Die Knie bewegen sich in der Startphase nach außen in Richtung der Fußspitzen; die Stange steigt dicht am Körper. Oberschenkel- und Hüftstreckung arbeiten gemeinsam. Am Ende aufrecht stehen, ohne die Lendenwirbelsäule zusätzlich zu überstrecken.'
+  - 'Quelle zur Muskelaktivität: Escamilla et al. (2002) fanden in ihrer akuten EMG-Studie höhere Aktivität von vastus medialis/lateralis im Sumo als conventional; EMG ist kein direkter Nachweis für Kraftzuwachs oder Verletzungsprävention. https://doi.org/10.1097/00005768-200204000-00019'
   - 'Merge wger 630 + yuhonas Sumo_Deadlift: Quell-Primärmuskeln widersprechen sich (yuhonas
     nur hamstrings, wger nur quads).'
   - 'Biomechanik Escamilla: Sumo Last hinter Knieachse → mehr Kniestreck-/Quad-Moment als
@@ -42,6 +46,7 @@ exercises:
   - unreviewed
   - github_issue
   source: unreviewed
+  enriched_at: '2026-12-10T07:59:00Z'
   source_selection:
     wger: 630
     yuhonas: Sumo_Deadlift
