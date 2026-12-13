@@ -1,1 +1,3 @@
 *.bak
+
+/vendor/bodyparts3d/meshes/

@@ -1,0 +1,1056 @@
+source: BodyParts3D 4.0 (DBCLS)
+license: CC BY 4.0 — see vendor/bodyparts3d/LICENSE.html
+attribution: BodyParts3D, © The Database Center for Life Science licensed under CC
+  Attribution 4.0 International
+citation: Mitsuhashi et al., Nucleic Acids Res. 2009; PMID 18835852
+indexes:
+- vendor/bodyparts3d/isa_parts_list_e.txt
+- vendor/bodyparts3d/isa_element_parts.txt
+meshes_archive: https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip
+note: Selfmade muscles/ + fma_kb_map remain SSOT. Composite muscles use ALIASES when
+  whole-FMA is missing in BP3D. Fetch OBJs via scripts/fetch_bodyparts3d_meshes.sh.
+linked_count: 46
+missing_count: 6
+muscles:
+- catalog_id: 506_diaphragm
+  fma_id: FMA:13295
+  path: muscles/abs/506_diaphragm.yml
+  label_en: Diaphragm
+  label_de: Zwerchfell
+  bp3d_concepts:
+  - FMA13295
+  bp3d_representation_ids:
+  - BP8798
+  bp3d_labels_en:
+  - diaphragm
+  meshes:
+  - element_file_id: FJ3131
+    name: diaphragm
+    obj: FJ3131.obj
+  mesh_count: 1
+  alias_used: false
+- catalog_id: 401_triceps_brachii
+  fma_id: FMA:37688
+  path: muscles/arms/401_triceps_brachii.yml
+  label_en: Triceps
+  label_de: Trizeps
+  bp3d_concepts:
+  - FMA37688
+  - FMA37692
+  - FMA37693
+  - FMA37694
+  bp3d_representation_ids:
+  - BP8345
+  - BP8258
+  - BP8526
+  bp3d_labels_en:
+  - long head of triceps brachii
+  - medial head of triceps brachii
+  - lateral head of triceps brachii
+  meshes:
+  - &id001
+    element_file_id: FJ1479
+    name: long head of triceps brachii
+    obj: FJ1479.obj
+  - &id002
+    element_file_id: FJ1479M
+    name: long head of triceps brachii
+    obj: FJ1479M.obj
+  - &id005
+    element_file_id: FJ1480
+    name: medial head of triceps brachii
+    obj: FJ1480.obj
+  - &id006
+    element_file_id: FJ1480M
+    name: medial head of triceps brachii
+    obj: FJ1480M.obj
+  - &id003
+    element_file_id: FJ1477
+    name: lateral head of triceps brachii
+    obj: FJ1477.obj
+  - &id004
+    element_file_id: FJ1477M
+    name: lateral head of triceps brachii
+    obj: FJ1477M.obj
+  mesh_count: 6
+  alias_used: true
+- catalog_id: 401a_triceps_long_head
+  fma_id: FMA:37692
+  path: muscles/arms/401a_triceps_long_head.yml
+  label_en: Triceps (Long Head)
+  label_de: Trizeps (Langer Kopf)
+  bp3d_concepts:
+  - FMA37692
+  bp3d_representation_ids:
+  - BP8345
+  bp3d_labels_en:
+  - long head of triceps brachii
+  meshes:
+  - *id001
+  - *id002
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 401b_triceps_lateral_head
+  fma_id: FMA:37694
+  path: muscles/arms/401b_triceps_lateral_head.yml
+  label_en: Triceps (Lateral Head)
+  label_de: Trizeps (Lateraler Kopf)
+  bp3d_concepts:
+  - FMA37694
+  bp3d_representation_ids:
+  - BP8526
+  bp3d_labels_en:
+  - lateral head of triceps brachii
+  meshes:
+  - *id003
+  - *id004
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 401c_triceps_medial_head
+  fma_id: FMA:37693
+  path: muscles/arms/401c_triceps_medial_head.yml
+  label_en: Triceps (Medial Head)
+  label_de: Trizeps (Medialer Kopf)
+  bp3d_concepts:
+  - FMA37693
+  bp3d_representation_ids:
+  - BP8258
+  bp3d_labels_en:
+  - medial head of triceps brachii
+  meshes:
+  - *id005
+  - *id006
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 402_biceps_brachii
+  fma_id: FMA:37670
+  path: muscles/arms/402_biceps_brachii.yml
+  label_en: Biceps
+  label_de: Bizeps
+  bp3d_concepts:
+  - FMA37670
+  - FMA37682
+  - FMA37683
+  bp3d_representation_ids:
+  - BP9154
+  - BP8817
+  bp3d_labels_en:
+  - short head of biceps brachii
+  - long head of biceps brachii
+  meshes:
+  - element_file_id: FJ1512
+    name: short head of biceps brachii
+    obj: FJ1512.obj
+  - element_file_id: FJ1512M
+    name: short head of biceps brachii
+    obj: FJ1512M.obj
+  - element_file_id: FJ1478
+    name: long head of biceps brachii
+    obj: FJ1478.obj
+  - element_file_id: FJ1478M
+    name: long head of biceps brachii
+    obj: FJ1478M.obj
+  mesh_count: 4
+  alias_used: true
+- catalog_id: 403_brachialis
+  fma_id: FMA:37667
+  path: muscles/arms/403_brachialis.yml
+  label_en: Brachialis
+  label_de: Armbeuger
+  bp3d_concepts:
+  - FMA37667
+  bp3d_representation_ids:
+  - BP8685
+  bp3d_labels_en:
+  - brachialis
+  meshes:
+  - element_file_id: FJ1486
+    name: brachialis
+    obj: FJ1486.obj
+  - element_file_id: FJ1486M
+    name: brachialis
+    obj: FJ1486M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 404_brachioradialis
+  fma_id: FMA:38485
+  path: muscles/arms/404_brachioradialis.yml
+  label_en: Brachioradialis
+  label_de: Oberarmspeichenmuskel
+  bp3d_concepts:
+  - FMA38485
+  bp3d_representation_ids:
+  - BP8245
+  bp3d_labels_en:
+  - brachioradialis
+  meshes:
+  - element_file_id: FJ1487
+    name: brachioradialis
+    obj: FJ1487.obj
+  - element_file_id: FJ1487M
+    name: brachioradialis
+    obj: FJ1487M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 405a_flexor_digitorum_superficialis
+  fma_id: FMA:38469
+  path: muscles/arms/405a_flexor_digitorum_superficialis.yml
+  label_en: Flexor Digitorum Superficialis
+  label_de: Oberflächlicher Fingerbeuger
+  bp3d_concepts:
+  - FMA38469
+  bp3d_representation_ids:
+  - BP8285
+  bp3d_labels_en:
+  - flexor digitorum superficialis
+  meshes:
+  - element_file_id: FJ1475
+    name: flexor digitorum superficialis
+    obj: FJ1475.obj
+  - element_file_id: FJ1475M
+    name: flexor digitorum superficialis
+    obj: FJ1475M.obj
+  - element_file_id: FJ1499
+    name: flexor digitorum superficialis
+    obj: FJ1499.obj
+  - element_file_id: FJ1499M
+    name: flexor digitorum superficialis
+    obj: FJ1499M.obj
+  mesh_count: 4
+  alias_used: false
+- catalog_id: 405b_flexor_carpi_ulnaris
+  fma_id: FMA:38465
+  path: muscles/arms/405b_flexor_carpi_ulnaris.yml
+  label_en: Flexor Carpi Ulnaris
+  label_de: Ellenseitiger Handbeuger
+  bp3d_concepts:
+  - FMA38465
+  - FMA38615
+  - FMA38616
+  bp3d_representation_ids:
+  - BP8145
+  - BP8541
+  bp3d_labels_en:
+  - humeral head of flexor carpi ulnaris
+  - ulnar head of flexor carpi ulnaris
+  meshes:
+  - element_file_id: FJ1473
+    name: humeral head of flexor carpi ulnaris
+    obj: FJ1473.obj
+  - element_file_id: FJ1473M
+    name: humeral head of flexor carpi ulnaris
+    obj: FJ1473M.obj
+  - element_file_id: FJ1518
+    name: ulnar head of flexor carpi ulnaris
+    obj: FJ1518.obj
+  - element_file_id: FJ1518M
+    name: ulnar head of flexor carpi ulnaris
+    obj: FJ1518M.obj
+  mesh_count: 4
+  alias_used: true
+- catalog_id: 405c_flexor_carpi_radialis
+  fma_id: FMA:38459
+  path: muscles/arms/405c_flexor_carpi_radialis.yml
+  label_en: Flexor Carpi Radialis
+  label_de: Speichenseitiger Handbeuger
+  bp3d_concepts:
+  - FMA38459
+  bp3d_representation_ids:
+  - BP8941
+  bp3d_labels_en:
+  - flexor carpi radialis
+  meshes:
+  - element_file_id: FJ1496
+    name: flexor carpi radialis
+    obj: FJ1496.obj
+  - element_file_id: FJ1496M
+    name: flexor carpi radialis
+    obj: FJ1496M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 405d_palmaris_longus
+  fma_id: FMA:38462
+  path: muscles/arms/405d_palmaris_longus.yml
+  label_en: Palmaris Longus
+  label_de: Langer Hohlhandmuskel
+  bp3d_concepts:
+  - FMA38462
+  bp3d_representation_ids:
+  - BP7782
+  bp3d_labels_en:
+  - palmaris longus
+  meshes:
+  - element_file_id: FJ1502
+    name: palmaris longus
+    obj: FJ1502.obj
+  - element_file_id: FJ1502M
+    name: palmaris longus
+    obj: FJ1502M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 406a_extensor_digitorum
+  fma_id: FMA:38500
+  path: muscles/arms/406a_extensor_digitorum.yml
+  label_en: Extensor Digitorum
+  label_de: Fingerstrecker
+  bp3d_concepts:
+  - FMA38500
+  bp3d_representation_ids:
+  - BP8561
+  bp3d_labels_en:
+  - extensor digitorum
+  meshes:
+  - element_file_id: FJ1492
+    name: extensor digitorum
+    obj: FJ1492.obj
+  - element_file_id: FJ1492M
+    name: extensor digitorum
+    obj: FJ1492M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 406b_extensor_carpi_radialis_longus
+  fma_id: FMA:38494
+  path: muscles/arms/406b_extensor_carpi_radialis_longus.yml
+  label_en: Extensor Carpi Radialis Longus
+  label_de: Langer speichenseitiger Handstrecker
+  bp3d_concepts:
+  - FMA38494
+  bp3d_representation_ids:
+  - BP9281
+  bp3d_labels_en:
+  - extensor carpi radialis longus
+  meshes:
+  - element_file_id: FJ1490
+    name: extensor carpi radialis longus
+    obj: FJ1490.obj
+  - element_file_id: FJ1490M
+    name: extensor carpi radialis longus
+    obj: FJ1490M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 406c_extensor_carpi_radialis_brevis
+  fma_id: FMA:38497
+  path: muscles/arms/406c_extensor_carpi_radialis_brevis.yml
+  label_en: Extensor Carpi Radialis Brevis
+  label_de: Kurzer speichenseitiger Handstrecker
+  bp3d_concepts:
+  - FMA38497
+  bp3d_representation_ids:
+  - BP9288
+  bp3d_labels_en:
+  - extensor carpi radialis brevis
+  meshes:
+  - element_file_id: FJ1489
+    name: extensor carpi radialis brevis
+    obj: FJ1489.obj
+  - element_file_id: FJ1489M
+    name: extensor carpi radialis brevis
+    obj: FJ1489M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 406d_extensor_carpi_ulnaris
+  fma_id: FMA:38506
+  path: muscles/arms/406d_extensor_carpi_ulnaris.yml
+  label_en: Extensor Carpi Ulnaris
+  label_de: Ellenseitiger Handstrecker
+  bp3d_concepts:
+  - FMA38506
+  bp3d_representation_ids:
+  - BP7971
+  bp3d_labels_en:
+  - extensor carpi ulnaris
+  meshes:
+  - element_file_id: FJ1472
+    name: extensor carpi ulnaris
+    obj: FJ1472.obj
+  - element_file_id: FJ1472M
+    name: extensor carpi ulnaris
+    obj: FJ1472M.obj
+  - element_file_id: FJ1517
+    name: extensor carpi ulnaris
+    obj: FJ1517.obj
+  - element_file_id: FJ1517M
+    name: extensor carpi ulnaris
+    obj: FJ1517M.obj
+  mesh_count: 4
+  alias_used: false
+- catalog_id: 407_anconeus
+  fma_id: FMA:37704
+  path: muscles/arms/407_anconeus.yml
+  label_en: Anconeus
+  label_de: Knorrenmuskel
+  bp3d_concepts:
+  - FMA37704
+  bp3d_representation_ids:
+  - BP8963
+  bp3d_labels_en:
+  - anconeus
+  meshes:
+  - element_file_id: FJ1485
+    name: anconeus
+    obj: FJ1485.obj
+  - element_file_id: FJ1485M
+    name: anconeus
+    obj: FJ1485M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 202_trapezius
+  fma_id: FMA:9626
+  path: muscles/back/202_trapezius.yml
+  label_en: Traps
+  label_de: Trapezmuskel
+  bp3d_concepts:
+  - FMA9626
+  - FMA32555
+  - FMA32556
+  - FMA32557
+  bp3d_representation_ids:
+  - BP8226
+  - BP8253
+  - BP8268
+  bp3d_labels_en:
+  - ascending part of trapezius
+  - transverse part of trapezius
+  - descending part of trapezius
+  meshes:
+  - element_file_id: FJ1520
+    name: ascending part of trapezius
+    obj: FJ1520.obj
+  - element_file_id: FJ1520M
+    name: ascending part of trapezius
+    obj: FJ1520M.obj
+  - element_file_id: FJ1554
+    name: transverse part of trapezius
+    obj: FJ1554.obj
+  - element_file_id: FJ1554M
+    name: transverse part of trapezius
+    obj: FJ1554M.obj
+  - element_file_id: FJ1521
+    name: descending part of trapezius
+    obj: FJ1521.obj
+  - element_file_id: FJ1521M
+    name: descending part of trapezius
+    obj: FJ1521M.obj
+  mesh_count: 6
+  alias_used: true
+- catalog_id: 207_teres_major
+  fma_id: FMA:32549
+  path: muscles/back/207_teres_major.yml
+  label_en: Teres Major
+  label_de: Großer Rundmuskel
+  bp3d_concepts:
+  - FMA32549
+  bp3d_representation_ids:
+  - BP8288
+  bp3d_labels_en:
+  - teres major
+  meshes:
+  - element_file_id: FJ1507
+    name: teres major
+    obj: FJ1507.obj
+  - element_file_id: FJ1507M
+    name: teres major
+    obj: FJ1507M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 701a_gastrocnemius_medial
+  fma_id: FMA:45956
+  path: muscles/calves/701a_gastrocnemius_medial.yml
+  label_en: Calves (Medial Head)
+  label_de: Zwillingswadenmuskel (Medialer Kopf)
+  bp3d_concepts:
+  - FMA45956
+  bp3d_representation_ids:
+  - BP9218
+  bp3d_labels_en:
+  - medial head of gastrocnemius
+  meshes:
+  - element_file_id: FJ1397
+    name: medial head of gastrocnemius
+    obj: FJ1397.obj
+  - element_file_id: FJ1397M
+    name: medial head of gastrocnemius
+    obj: FJ1397M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 701b_gastrocnemius_lateral
+  fma_id: FMA:45959
+  path: muscles/calves/701b_gastrocnemius_lateral.yml
+  label_en: Calves (Lateral Head)
+  label_de: Zwillingswadenmuskel (Lateraler Kopf)
+  bp3d_concepts:
+  - FMA45959
+  bp3d_representation_ids:
+  - BP7940
+  bp3d_labels_en:
+  - lateral head of gastrocnemius
+  meshes:
+  - element_file_id: FJ1394
+    name: lateral head of gastrocnemius
+    obj: FJ1394.obj
+  - element_file_id: FJ1394M
+    name: lateral head of gastrocnemius
+    obj: FJ1394M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 702_soleus
+  fma_id: FMA:22542
+  path: muscles/calves/702_soleus.yml
+  label_en: Calves (Lower)
+  label_de: Schollenmuskel
+  bp3d_concepts:
+  - FMA22542
+  bp3d_representation_ids:
+  - BP8820
+  bp3d_labels_en:
+  - soleus
+  meshes:
+  - element_file_id: FJ1437
+    name: soleus
+    obj: FJ1437.obj
+  - element_file_id: FJ1437M
+    name: soleus
+    obj: FJ1437M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 703_tibialis_anterior
+  fma_id: FMA:22532
+  path: muscles/calves/703_tibialis_anterior.yml
+  label_en: Tibialis
+  label_de: Vorderer Schienbeinmuskel
+  bp3d_concepts:
+  - FMA22532
+  bp3d_representation_ids:
+  - BP8721
+  bp3d_labels_en:
+  - tibialis anterior
+  meshes:
+  - element_file_id: FJ1439
+    name: tibialis anterior
+    obj: FJ1439.obj
+  - element_file_id: FJ1439M
+    name: tibialis anterior
+    obj: FJ1439M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 101_pectoralis_major
+  fma_id: FMA:9627
+  path: muscles/chest/101_pectoralis_major.yml
+  label_en: Chest (Large)
+  label_de: Großer Brustmuskel
+  bp3d_concepts:
+  - FMA9627
+  - FMA34687
+  - FMA34696
+  - FMA34699
+  bp3d_representation_ids:
+  - BP9096
+  - BP8324
+  - BP7863
+  bp3d_labels_en:
+  - clavicular part of pectoralis major
+  - sternocostal part of pectoralis major
+  - abdominal part of pectoralis major
+  meshes:
+  - &id007
+    element_file_id: FJ1447
+    name: clavicular part of pectoralis major
+    obj: FJ1447.obj
+  - &id008
+    element_file_id: FJ1447M
+    name: clavicular part of pectoralis major
+    obj: FJ1447M.obj
+  - &id009
+    element_file_id: FJ1464
+    name: sternocostal part of pectoralis major
+    obj: FJ1464.obj
+  - &id010
+    element_file_id: FJ1464M
+    name: sternocostal part of pectoralis major
+    obj: FJ1464M.obj
+  - element_file_id: FJ1446
+    name: abdominal part of pectoralis major
+    obj: FJ1446.obj
+  - element_file_id: FJ1446M
+    name: abdominal part of pectoralis major
+    obj: FJ1446M.obj
+  mesh_count: 6
+  alias_used: true
+- catalog_id: 102_pectoralis_major_clavicular
+  fma_id: FMA:34687
+  path: muscles/chest/102_pectoralis_major_clavicular.yml
+  label_en: Upper Chest
+  label_de: Oberer Brustmuskel
+  bp3d_concepts:
+  - FMA34687
+  bp3d_representation_ids:
+  - BP9096
+  bp3d_labels_en:
+  - clavicular part of pectoralis major
+  meshes:
+  - *id007
+  - *id008
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 103_pectoralis_major_sternal
+  fma_id: FMA:34688
+  path: muscles/chest/103_pectoralis_major_sternal.yml
+  label_en: Lower Chest (Sternocostal)
+  label_de: Unterer/Sternaler Brustmuskel
+  bp3d_concepts:
+  - FMA34688
+  - FMA34696
+  bp3d_representation_ids:
+  - BP8324
+  bp3d_labels_en:
+  - sternocostal part of pectoralis major
+  meshes:
+  - *id009
+  - *id010
+  mesh_count: 2
+  alias_used: true
+- catalog_id: 104_pectoralis_minor
+  fma_id: FMA:13109
+  path: muscles/chest/104_pectoralis_minor.yml
+  label_en: Chest (Small)
+  label_de: Kleiner Brustmuskel
+  bp3d_concepts:
+  - FMA13109
+  bp3d_representation_ids:
+  - BP9039
+  bp3d_labels_en:
+  - pectoralis minor
+  meshes:
+  - element_file_id: FJ1456
+    name: pectoralis minor
+    obj: FJ1456.obj
+  - element_file_id: FJ1456M
+    name: pectoralis minor
+    obj: FJ1456M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 105_serratus_anterior
+  fma_id: FMA:13397
+  path: muscles/chest/105_serratus_anterior.yml
+  label_en: Serratus
+  label_de: Vorderer Sägemuskel
+  bp3d_concepts:
+  - FMA13397
+  bp3d_representation_ids:
+  - BP8761
+  bp3d_labels_en:
+  - serratus anterior
+  meshes:
+  - element_file_id: FJ1459
+    name: serratus anterior
+    obj: FJ1459.obj
+  - element_file_id: FJ1459M
+    name: serratus anterior
+    obj: FJ1459M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 601a_rectus_femoris
+  fma_id: FMA:22430
+  path: muscles/legs/601a_rectus_femoris.yml
+  label_en: Quads (Rectus)
+  label_de: Gerader Oberschenkelmuskel
+  bp3d_concepts:
+  - FMA22430
+  bp3d_representation_ids:
+  - BP8095
+  bp3d_labels_en:
+  - rectus femoris
+  meshes:
+  - element_file_id: FJ1433
+    name: rectus femoris
+    obj: FJ1433.obj
+  - element_file_id: FJ1433M
+    name: rectus femoris
+    obj: FJ1433M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 601b_vastus_lateralis
+  fma_id: FMA:22431
+  path: muscles/legs/601b_vastus_lateralis.yml
+  label_en: Quads (Outer)
+  label_de: Äußerer breiter Oberschenkelmuskel
+  bp3d_concepts:
+  - FMA22431
+  bp3d_representation_ids:
+  - BP8755
+  bp3d_labels_en:
+  - vastus lateralis
+  meshes:
+  - element_file_id: FJ1442
+    name: vastus lateralis
+    obj: FJ1442.obj
+  - element_file_id: FJ1442M
+    name: vastus lateralis
+    obj: FJ1442M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 601c_vastus_medialis
+  fma_id: FMA:22432
+  path: muscles/legs/601c_vastus_medialis.yml
+  label_en: Quads (Inner)
+  label_de: Innerer breiter Oberschenkelmuskel
+  bp3d_concepts:
+  - FMA22432
+  bp3d_representation_ids:
+  - BP9129
+  bp3d_labels_en:
+  - vastus medialis
+  meshes:
+  - element_file_id: FJ1443
+    name: vastus medialis
+    obj: FJ1443.obj
+  - element_file_id: FJ1443M
+    name: vastus medialis
+    obj: FJ1443M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 601d_vastus_intermedius
+  fma_id: FMA:22433
+  path: muscles/legs/601d_vastus_intermedius.yml
+  label_en: Quads (Middle)
+  label_de: Mittlerer breiter Oberschenkelmuskel
+  bp3d_concepts:
+  - FMA22433
+  bp3d_representation_ids:
+  - BP9208
+  bp3d_labels_en:
+  - vastus intermedius
+  meshes:
+  - element_file_id: FJ1441
+    name: vastus intermedius
+    obj: FJ1441.obj
+  - element_file_id: FJ1441M
+    name: vastus intermedius
+    obj: FJ1441M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 602a_adductor_magnus
+  fma_id: FMA:22443
+  path: muscles/legs/602a_adductor_magnus.yml
+  label_en: Adductor Magnus
+  label_de: Großer Adduktorenmuskel
+  bp3d_concepts:
+  - FMA22443
+  bp3d_representation_ids:
+  - BP8973
+  bp3d_labels_en:
+  - adductor magnus
+  meshes:
+  - element_file_id: FJ1403
+    name: adductor magnus
+    obj: FJ1403.obj
+  - element_file_id: FJ1403M
+    name: adductor magnus
+    obj: FJ1403M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 602b_adductor_longus
+  fma_id: FMA:22441
+  path: muscles/legs/602b_adductor_longus.yml
+  label_en: Adductor Longus
+  label_de: Langer Adduktorenmuskel
+  bp3d_concepts:
+  - FMA22441
+  bp3d_representation_ids:
+  - BP8605
+  bp3d_labels_en:
+  - adductor longus
+  meshes:
+  - element_file_id: FJ1402
+    name: adductor longus
+    obj: FJ1402.obj
+  - element_file_id: FJ1402M
+    name: adductor longus
+    obj: FJ1402M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 602c_adductor_brevis
+  fma_id: FMA:22442
+  path: muscles/legs/602c_adductor_brevis.yml
+  label_en: Adductor Brevis
+  label_de: Kurzer Adduktorenmuskel
+  bp3d_concepts:
+  - FMA22442
+  bp3d_representation_ids:
+  - BP9100
+  bp3d_labels_en:
+  - adductor brevis
+  meshes:
+  - element_file_id: FJ1401
+    name: adductor brevis
+    obj: FJ1401.obj
+  - element_file_id: FJ1401M
+    name: adductor brevis
+    obj: FJ1401M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 603_gluteus_maximus
+  fma_id: FMA:22314
+  path: muscles/legs/603_gluteus_maximus.yml
+  label_en: Glutes
+  label_de: Großer Gesäßmuskel
+  bp3d_concepts:
+  - FMA22314
+  bp3d_representation_ids:
+  - BP8402
+  bp3d_labels_en:
+  - gluteus maximus
+  meshes:
+  - element_file_id: FJ1418
+    name: gluteus maximus
+    obj: FJ1418.obj
+  - element_file_id: FJ1418M
+    name: gluteus maximus
+    obj: FJ1418M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 604a_biceps_femoris
+  fma_id: FMA:22356
+  path: muscles/legs/604a_biceps_femoris.yml
+  label_en: Hamstrings (Outer)
+  label_de: Zweiköpfiger Oberschenkelmuskel
+  bp3d_concepts:
+  - FMA22356
+  - FMA45887
+  - FMA45890
+  bp3d_representation_ids:
+  - BP8332
+  - BP8617
+  bp3d_labels_en:
+  - long head of biceps femoris
+  - short head of biceps femoris
+  meshes:
+  - element_file_id: FJ1395
+    name: long head of biceps femoris
+    obj: FJ1395.obj
+  - element_file_id: FJ1395M
+    name: long head of biceps femoris
+    obj: FJ1395M.obj
+  - element_file_id: FJ1444
+    name: short head of biceps femoris
+    obj: FJ1444.obj
+  - element_file_id: FJ1444M
+    name: short head of biceps femoris
+    obj: FJ1444M.obj
+  mesh_count: 4
+  alias_used: true
+- catalog_id: 604b_semitendinosus
+  fma_id: FMA:22357
+  path: muscles/legs/604b_semitendinosus.yml
+  label_en: Hamstrings (Inner)
+  label_de: Halbsehniger Muskel
+  bp3d_concepts:
+  - FMA22357
+  bp3d_representation_ids:
+  - BP9067
+  bp3d_labels_en:
+  - semitendinosus
+  meshes:
+  - element_file_id: FJ1436
+    name: semitendinosus
+    obj: FJ1436.obj
+  - element_file_id: FJ1436M
+    name: semitendinosus
+    obj: FJ1436M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 604c_semimembranosus
+  fma_id: FMA:22438
+  path: muscles/legs/604c_semimembranosus.yml
+  label_en: Hamstrings (Deep)
+  label_de: Halbmembranöser Muskel
+  bp3d_concepts:
+  - FMA22438
+  bp3d_representation_ids:
+  - BP7830
+  bp3d_labels_en:
+  - semimembranosus
+  meshes:
+  - element_file_id: FJ1435
+    name: semimembranosus
+    obj: FJ1435.obj
+  - element_file_id: FJ1435M
+    name: semimembranosus
+    obj: FJ1435M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 607_iliopsoas
+  fma_id: FMA:64918
+  path: muscles/legs/607_iliopsoas.yml
+  label_en: Hip Flexor
+  label_de: Hüftbeuger
+  bp3d_concepts:
+  - FMA64918
+  - FMA18060
+  - FMA22310
+  bp3d_representation_ids:
+  - BP8374
+  - BP8313
+  bp3d_labels_en:
+  - psoas major
+  - iliacus
+  meshes:
+  - element_file_id: FJ1431
+    name: psoas major
+    obj: FJ1431.obj
+  - element_file_id: FJ1431M
+    name: psoas major
+    obj: FJ1431M.obj
+  - element_file_id: FJ1422
+    name: iliacus
+    obj: FJ1422.obj
+  - element_file_id: FJ1422M
+    name: iliacus
+    obj: FJ1422M.obj
+  mesh_count: 4
+  alias_used: true
+- catalog_id: 608_gluteus_medius
+  fma_id: FMA:22315
+  path: muscles/legs/608_gluteus_medius.yml
+  label_en: Side Glutes
+  label_de: Mittlerer Gesäßmuskel
+  bp3d_concepts:
+  - FMA22315
+  bp3d_representation_ids:
+  - BP9214
+  bp3d_labels_en:
+  - gluteus medius
+  meshes:
+  - element_file_id: FJ1419
+    name: gluteus medius
+    obj: FJ1419.obj
+  - element_file_id: FJ1419M
+    name: gluteus medius
+    obj: FJ1419M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 609_gluteus_minimus
+  fma_id: FMA:22317
+  path: muscles/legs/609_gluteus_minimus.yml
+  label_en: Glutes (Minor)
+  label_de: Kleiner Gesäßmuskel
+  bp3d_concepts:
+  - FMA22317
+  bp3d_representation_ids:
+  - BP8624
+  bp3d_labels_en:
+  - gluteus minimus
+  meshes:
+  - element_file_id: FJ1420
+    name: gluteus minimus
+    obj: FJ1420.obj
+  - element_file_id: FJ1420M
+    name: gluteus minimus
+    obj: FJ1420M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 305_supraspinatus
+  fma_id: FMA:9629
+  path: muscles/shoulders/305_supraspinatus.yml
+  label_en: Supraspinatus
+  label_de: Obergrätenmuskel
+  bp3d_concepts:
+  - FMA9629
+  bp3d_representation_ids:
+  - BP8377
+  bp3d_labels_en:
+  - supraspinatus
+  meshes:
+  - element_file_id: FJ1506
+    name: supraspinatus
+    obj: FJ1506.obj
+  - element_file_id: FJ1506M
+    name: supraspinatus
+    obj: FJ1506M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 306_infraspinatus
+  fma_id: FMA:32546
+  path: muscles/shoulders/306_infraspinatus.yml
+  label_en: Infraspinatus
+  label_de: Untergrätenmuskel
+  bp3d_concepts:
+  - FMA32546
+  bp3d_representation_ids:
+  - BP8966
+  bp3d_labels_en:
+  - infraspinatus
+  meshes:
+  - element_file_id: FJ1500
+    name: infraspinatus
+    obj: FJ1500.obj
+  - element_file_id: FJ1500M
+    name: infraspinatus
+    obj: FJ1500M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 307_teres_minor
+  fma_id: FMA:32550
+  path: muscles/shoulders/307_teres_minor.yml
+  label_en: Teres Minor
+  label_de: Kleiner Rundmuskel
+  bp3d_concepts:
+  - FMA32550
+  bp3d_representation_ids:
+  - BP9198
+  bp3d_labels_en:
+  - teres minor
+  meshes:
+  - element_file_id: FJ1508
+    name: teres minor
+    obj: FJ1508.obj
+  - element_file_id: FJ1508M
+    name: teres minor
+    obj: FJ1508M.obj
+  mesh_count: 2
+  alias_used: false
+- catalog_id: 308_subscapularis
+  fma_id: FMA:13413
+  path: muscles/shoulders/308_subscapularis.yml
+  label_en: Subscapularis
+  label_de: Unterschulterblattmuskel
+  bp3d_concepts:
+  - FMA13413
+  bp3d_representation_ids:
+  - BP8215
+  bp3d_labels_en:
+  - subscapularis
+  meshes:
+  - element_file_id: FJ1504
+    name: subscapularis
+    obj: FJ1504.obj
+  - element_file_id: FJ1504M
+    name: subscapularis
+    obj: FJ1504M.obj
+  mesh_count: 2
+  alias_used: false
+missing_fma:
+- catalog_id: 501_rectus_abdominis
+  fma_id: FMA:9628
+  tried:
+  - FMA9628
+- catalog_id: 504_transverse_abdominis
+  fma_id: FMA:15570
+  tried:
+  - FMA15570
+- catalog_id: 505_quadratus_lumborum
+  fma_id: FMA:15569
+  tried:
+  - FMA15569
+- catalog_id: 507_multifidus
+  fma_id: FMA:22827
+  tried:
+  - FMA22827
+- catalog_id: 201_latissimus_dorsi
+  fma_id: FMA:13357
+  tried:
+  - FMA13357
+- catalog_id: 304_rotator_cuff
+  fma_id: FMA:82650
+  tried:
+  - FMA82650
