@@ -1,13 +1,22 @@
 # Bioenergetische Prinzipien
 
-## Grounding
-Kontakt der Füße mit dem Boden. Ermöglicht Energiefluss durch die Beine ins Becken. Grundübung: Vorbeuge mit leicht gebeugten Knien.
+Die bioenergetische Arbeit nach Alexander Lowen baut auf wenigen, eng miteinander verbundenen Prinzipien auf. Sie dienen hier nicht der Charakterdiagnose, sondern der praktischen Verbesserung von Körperwahrnehmung, Bewegungsqualität, Spannungsregulation und Erholung im Kontext von Krafttraining.
 
-## Atmung
-Tiefe, freie Atmung (meist durch den Mund) als Träger der Energie. Flache Brustatmung hält Spannung aufrecht.
+## Übersicht
 
-## Vibration
-Unwillkürliche Schwingungen in den Beinen oder im Körper als Zeichen, dass chronische Muskelspannung nachgibt.
+| Prinzip              | Kurzbeschreibung                                      | Typische Übung / Bezug                  |
+|----------------------|-------------------------------------------------------|-----------------------------------------|
+| [Grounding](grounding.md) | Bodenkontakt und Energiefluss in die Beine            | Forward Bend, leicht gebeugte Knie      |
+| [Atmung](atmung.md)       | Freie, tiefe Atmung als Träger der Energie            | Bogen, bewusste Mundatmung              |
+| [Vibration](vibration.md) | Unwillkürliche Schwingungen als Zeichen der Lösung    | Grounding-Übungen, Bogen                |
+| [Motilität & Pulsation](motilitaet-pulsation.md) | Freie Bewegung und organischer Rhythmus         | Beckenmobilisation, Hüftarbeit          |
+| [Ladung & Entladung](ladung-entladung.md) | Wechsel zwischen Aufbau und Lösung von Energie   | Krafttraining ↔ bioenergetische Übungen |
+| [Selbstbesitz](selbstbesitz.md) | Körperwahrnehmung und Fähigkeit zur Selbstregulation | Alle Übungen + Reflexion                |
 
-## Spannung und Entspannung
-Bewusster Wechsel zwischen Anspannung (Kraftübung) und Lösung (bioenergetische Übungen). Ziel ist nicht dauernde Entspannung, sondern die Fähigkeit, beide Zustände zu erleben.
+## Grundgedanke
+
+Lowen formulierte es so: Körper und Geist sind funktional identisch. Was im Körper geschieht (Spannung, Atmung, Bewegungsfreiheit), spiegelt sich im Erleben und umgekehrt. Chronische Muskelspannung („Panzerung“) bindet Energie und schränkt Motilität, Atmung und Ausdruck ein.
+
+Im Krafttraining ist hohe Spannung funktional notwendig (Ladung). Wird diese Spannung jedoch nicht wieder gelöst, kann sie sich zu chronischer Haltung verfestigen. Bioenergetische Prinzipien und Übungen unterstützen den bewussten Wechsel zwischen Anspannung und Lösung.
+
+**Hinweis:** Dies ist eine praktische Synthese für Trainingskontexte (Wahrnehmung, Mobilität, Erholung). Es ersetzt keine Psychotherapie und stellt keine Charakterdiagnose dar.
