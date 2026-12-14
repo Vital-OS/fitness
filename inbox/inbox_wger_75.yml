@@ -19,7 +19,7 @@ exercises:
   category: push
   type: compound
   movements:
-  - horizontal_press
+  - horizontal_push
   - shoulder_horizontal_adduction
   - elbow_extension
   - scapular_stability
