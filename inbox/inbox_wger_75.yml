@@ -1,0 +1,98 @@
+name: inbox_wger_75
+description: "Inbox-Draft fuer Kurzhantel-Bankdruecken (Flachbank); Schwerpunkt Bewegungsmechanik und Variantenvergleich."
+enriched_at: '2026-12-14T07:13:00Z'
+exercises:
+- exercise_id: wger_75
+  id: wger_75
+  name: Kurzhantel-Bankdrücken (Flachbank)
+  display_name: Kurzhantel-Bankdrücken (Flachbank)
+  german: Kurzhantel-Bankdrücken (Flachbank)
+  english: Flat Dumbbell Bench Press
+  aliases:
+  - Bankdrücken KH
+  - Kurzhantel-Bankdrücken
+  - Dumbbell Bench Press
+  search_aliases:
+  - wger_75
+  - Bankdrücken mit Kurzhanteln
+  - Kurzhantel Brustdrücken Flachbank
+  category: push
+  type: compound
+  movements:
+  - horizontal_push
+  - shoulder_horizontal_adduction
+  - elbow_extension
+  - scapular_stability
+  equipment:
+  - bench
+  - dumbbell
+  primary_muscles:
+  - 101_pectoralis_major
+  secondary_muscles:
+  - 301_anterior_deltoid
+  - 401_triceps_brachii
+  stabilizers:
+  - 304_rotator_cuff
+  - 202b_trapezius_middle
+  - 205_rhomboids
+  - 501_rectus_abdominis
+  instructions:
+  - "Setze dich mit den Kurzhanteln an den Oberschenkeln auf eine Flachbank. Lege dich kontrolliert zurück und bringe die Hanteln seitlich der Brust in eine stabile Startposition; bei schwerer Last eine helfende Person einsetzen."
+  - "Stelle die Füße sicher auf. Lasse den oberen Rücken auf dem Polster und nimm eine angenehme, leicht zurückgezogene Schulterblattposition ein, ohne die Schultern maximal nach unten zu zwingen."
+  - "Senke die Hanteln kontrolliert neben der Brust ab. Richte Handgelenke und Unterarme so aus, dass die Hanteln am Umkehrpunkt möglichst über den Unterarmen stehen."
+  - "Drücke die Hanteln kontrolliert nach oben. Halte beide Seiten stabil; die Hanteln müssen sich am oberen Punkt nicht berühren."
+  - "Beende die Wiederholung an einer kontrollierten, schmerzfreien oberen Position. Führe die Hanteln am Satzende sicher zu den Oberschenkeln zurück oder nutze Unterstützung."
+  coaching_notes:
+  - "Prüfe am Umkehrpunkt, ob Handgelenk, Hantel und Unterarm stabil übereinanderstehen; die genaue Ellbogenbahn hängt von Körperbau und komfortabler Schulterposition ab."
+  - "Kurzhanteln erlauben unabhängige Handbahnen und stellen höhere Stabilitätsanforderungen als Langhantel oder Smith-Maschine. Eine Studie mit zwölf trainierten Männern fand beim Kurzhantel-1-RM eine im Mittel geringere Last als bei der Langhantel; das ist kein fixer Umrechnungsfaktor. Saeterbakken et al. (2011), https://doi.org/10.1080/02640414.2010.543916."
+  - "In derselben akuten Studie unterschied sich die EMG-Aktivität von Pectoralis major und vorderem Deltoid nicht signifikant, während Bizeps- und Trizepsaktivität zwischen Varianten abwich. EMG beschreibt akute elektrische Aktivität und belegt keine langfristige Hypertrophie."
+  - "Langhantelstudien zeigen, dass Stangenbahn und modellierte Schulterkräfte mit Technik und Griffweite variieren. Ihre Ergebnisse sind ein Vergleichspunkt, keine identische Kurzhantelvorschrift. Mausehund & Krosshaug (2023), https://doi.org/10.1519/JSC.0000000000004191; Noteboom et al. (2024), https://doi.org/10.3389/fphys.2024.1393235."
+  common_errors:
+  - "Handgelenk stark abknicken: Hantel und Unterarm besser übereinander ausrichten."
+  - "Hanteln am oberen Punkt zusammenstoßen lassen: Endposition stabil halten, ohne Kontakt zu erzwingen."
+  - "Eine Seite deutlich schneller oder weiter bewegen: Last reduzieren und beide Seiten kontrolliert mit gleichem Bewegungsumfang führen."
+  - "Schmerzhafte Tiefe erzwingen: Umkehrpunkt an den kontrollierbaren, beschwerdefreien Bewegungsumfang anpassen."
+  - "Gesäß von der Bank heben, um die Hanteln weiterzudrücken: Last verringern und stabile Fuß- und Rumpfposition wählen."
+  original_description:
+  - "Der Bewegungsablauf ist ähnlich zur Übung mit einer Langhantel. Nehme die Gewichte in die Hände und lege dich auf die Bank. Halte die Hanteln neben der Brust auf Brustwarzenhöhe und drücke sie nun nach oben, bis die Arme ausgestreckt sind. Lasse die Gewichte nun langsam und kontrolliert runter."
+  wger_id: 75
+  wger_muscle_ids:
+    primary:
+    - 4
+    secondary:
+    - 2
+    - 5
+  external_ids:
+    wger:
+    - 75
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  - weekly_catalog
+  - movement_mechanics
+  - dumbbell
+  variations: []
+  source: unreviewed
+  enriched_at: '2026-12-14T07:13:00Z'
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger:
+      - '75'
+  source_snapshot:
+    wger:
+      wger_id: 75
+      wger_muscle_ids:
+        primary:
+        - 4
+        secondary:
+        - 2
+        - 5
+      original_description:
+      - "Der Bewegungsablauf ist ähnlich zur Übung mit einer Langhantel. Nehme die Gewichte in die Hände und lege dich auf die Bank. Halte die Hanteln neben der Brust auf Brustwarzenhöhe und drücke sie nun nach oben, bis die Arme ausgestreckt sind. Lasse die Gewichte nun langsam und kontrolliert runter."
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-14T07:13:00Z'
