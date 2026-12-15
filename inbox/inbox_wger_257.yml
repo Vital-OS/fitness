@@ -1,0 +1,47 @@
+name: inbox_wger_257
+description: Frontkniebeuge mit Langhantel – Frontablage und Technik
+enriched_at: '2026-12-15T07:20:10+00:00'
+exercises:
+- exercise_id: wger_257
+  id: wger_257
+  name: Frontkniebeuge mit Langhantel
+  display_name: Frontkniebeuge mit Langhantel
+  german: Frontkniebeuge mit Langhantel
+  english: Barbell Front Squat
+  category: squat
+  type: compound
+  equipment: [barbell, squat_rack]
+  primary_muscles: [601_quadriceps_femoris, 603_gluteus_maximus]
+  secondary_muscles: [602_adductors, 702_soleus]
+  stabilizers: [206_erector_spinae, 501_rectus_abdominis, 502_obliquus_externus, 503_obliquus_internus, 504_transverse_abdominis]
+  movements: [squat, knee_extension, hip_extension]
+  coaching_notes:
+  - "Ablage: Die Stange auf die vorderen Schultern legen, Ellbogen nach vorn und oben führen. Hände führen die Stange; bei Bedarf Kreuzgriff erproben. Rack und Sicherungen einstellen. (NSCA, Basics of Strength and Conditioning, Barbell Front Squat: https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf)"
+  - "Mit stabilem Stand und belasteter ganzer Fußsohle Knie und Hüfte kontrolliert beugen. Ellbogen so führen, dass die Stange auf den Schultern bleibt. Tiefe an Kontrolle und Beweglichkeit anpassen. (NSCA; Straub & Powers 2024: https://doi.org/10.26603/001c.94600)"
+  - "Zum Aufstehen in den Boden drücken und Hüfte und Knie strecken. Rumpf stabil halten; die individuelle Rumpfneigung hängt auch von Körperproportionen und Stand ab. (NSCA; Straub & Powers 2024)"
+  - "Quadrizeps streckt das Knie, Gluteus maximus und Teile des Adductor magnus unterstützen die Hüftstreckung. Der Soleus kontrolliert die Unterschenkelbewegung; Bauchwand und Rückenstrecker stabilisieren den Rumpf. (OpenStax, Anatomy and Physiology 2e, §§11.4, 11.6: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)"
+  - "Front- und Rückenkniebeuge unterscheiden sich in der Lastposition. In einer Studie mit 15 trainierten Gesunden waren modellierte Kniekompression und Kniestreckmoment beim Back Squat höher; daraus lässt sich keine Verletzungsprävention ableiten. (Gullett et al. 2009: https://doi.org/10.1519/JSC.0b013e31818546bb)"
+  common_errors:
+  - "Ellbogen sinken, Stange rollt vor: Last reduzieren und die Schulterablage mit leerer Stange üben."
+  - "Fersen heben ab: Stand und Sprunggelenksbeweglichkeit prüfen; Tiefe reduzieren oder stabile Fersenerhöhung testen."
+  - "Hüfte steigt deutlich vor den Schultern: Last reduzieren und Hüfte und Schultern kontrolliert zusammen anheben."
+  - "Handgelenk schmerzt: Satz stoppen, Ablage und Griff prüfen; Gewicht auf den Schultern tragen, gegebenenfalls Kreuzgriff testen."
+  tags: [unreviewed, wger, ci_enrichment, squat, front_squat]
+  wger_id: 257
+  wger_muscle_ids:
+    primary: [8]
+    secondary: [6]
+  external_ids:
+    wger: [257]
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger: ['257']
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-15T07:20:10+00:00'
+  enriched_at: '2026-12-15T07:20:10+00:00'
+  draft_note: "Quelltext wger_257 als Frontkniebeuge in der KB. Die rohe wger-Muskelzuordnung bleibt als Provenienz erhalten; die fachliche Zuordnung im Draft ist getrennt. Yuhonas Front_Barbell_Squat ist ein möglicher Kandidat, Zuordnung durch Coach prüfen."
