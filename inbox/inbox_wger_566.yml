@@ -1,0 +1,46 @@
+name: inbox_wger_566
+description: Schulterdrücken mit Langhantel im Sitzen – Sitzposition und Rumpfkontrolle
+enriched_at: '2026-12-16T07:36:38+00:00'
+exercises:
+- exercise_id: wger_566
+  id: wger_566
+  name: Schulterdrücken mit Langhantel im Sitzen
+  display_name: Schulterdrücken mit Langhantel im Sitzen
+  german: Schulterdrücken mit Langhantel im Sitzen
+  english: Seated Barbell Shoulder Press
+  category: push
+  type: compound
+  equipment: [barbell, bench, rack]
+  primary_muscles: [301_anterior_deltoid, 302_lateral_deltoid, 401_triceps_brachii]
+  secondary_muscles: [105_serratus_anterior, 202_trapezius]
+  stabilizers: [304_rotator_cuff, 206_erector_spinae, 504_transverse_abdominis]
+  movements: [shoulder_flexion, shoulder_abduction, elbow_extension, scapular_upward_rotation]
+  coaching_notes:
+  - "Bank stabil im Rack aufstellen, Sicherungen passend einstellen. Füße aufsetzen, Becken und Brustkorb übereinander ausrichten. Griff etwas außerhalb der Schultern wählen. Stange kontrolliert vor dem Körper führen. (Technikableitung: OpenStax, Anatomy and Physiology 2e, §11.5; Phadke et al. 2009: https://doi.org/10.1590/S1413-35552009005000012)"
+  - "Aus einer angenehmen Startposition vor der oberen Brust nach oben drücken. Ellbogen strecken und Aufwärtsrotation der Schulterblätter zulassen. Unterarme möglichst unter der Stange halten; nur so tief absenken, wie kontrolliert möglich. (OpenStax §11.5; Phadke et al. 2009)"
+  - "Deltoideus, besonders Pars clavicularis und acromialis, hebt den Oberarm; Trizeps streckt den Ellbogen. Serratus anterior und Trapezius unterstützen die Aufwärtsrotation, die Rotatorenmanschette stabilisiert den Humeruskopf. (OpenStax §11.5; Phadke et al. 2009)"
+  - "Im Sitzen den Rumpf gegen zunehmende Lendenextension stabilisieren. Im Vergleich zum Stehen entfällt ein Teil der Gleichgewichtsanforderung; die Bankposition und Last beeinflussen die Ausführung. Eine Studie an 15 Männern verglich akute EMG- und Maximalkraftwerte, keine langfristige Hypertrophie. (Saeterbakken & Fimland 2013: https://doi.org/10.1519/JSC.0b013e318276b873)"
+  common_errors:
+  - "Rippen weichen nach oben aus: Last reduzieren, Rumpf neu ausrichten und bei Bedarf Rückenlehne nutzen."
+  - "Stange wandert weit nach vorn: Griff und Unterarmposition prüfen; Stange kontrolliert näher über die Schulterlinie führen."
+  - "Schulterblätter bleiben hinten unten fixiert: beim Drücken natürliche Aufwärtsrotation zulassen."
+  - "Schmerz beim Absenken: Satz stoppen, Last und Bewegungsumfang prüfen; anhaltende Beschwerden fachlich abklären."
+  tags: [unreviewed, wger, ci_enrichment, shoulder_press, seated]
+  wger_id: 566
+  wger_muscle_ids:
+    primary: [2]
+    secondary: []
+  external_ids:
+    wger: [566]
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger: ['566']
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-16T07:36:38+00:00'
+  enriched_at: '2026-12-16T07:36:38+00:00'
+  draft_note: "Wger 566 ist laut KB-Snapshot sitzendes Langhanteldrücken. Yuhonas Seated_Barbell_Military_Press ist ein Kandidat zur manuellen Prüfung; keine automatische Zusammenführung. Stehender Strict Press bleibt eigenständig."
