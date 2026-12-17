@@ -1,0 +1,45 @@
+name: inbox_wger_501
+description: Ring-Dips – Stabilität und kontrollierter Stütz
+enriched_at: '2026-12-17T07:58:52+00:00'
+exercises:
+- exercise_id: wger_501
+  id: wger_501
+  name: Ring-Dips
+  display_name: Ring-Dips
+  german: Ring-Dips
+  english: Ring Dips
+  category: push
+  type: compound
+  equipment: [gymnastic_rings]
+  primary_muscles: [401_triceps_brachii, 101_pectoralis_major]
+  secondary_muscles: [301_anterior_deltoid]
+  stabilizers: [304_rotator_cuff, 105_serratus_anterior, 504_transverse_abdominis]
+  movements: [elbow_extension, shoulder_flexion, shoulder_adduction]
+  coaching_notes:
+  - "Ringe auf gleiche Höhe einstellen und sicheren Aufstieg vorbereiten. Im oberen Stütz die Ringe neben dem Körper kontrollieren; zunächst mit Fußunterstützung oder an festen Holmen üben. Coaching-Ableitung aus der Variantenanalyse: McKenzie et al. 2022, https://doi.org/10.3390/ijerph192013211"
+  - "Beim Absenken beugen die Ellbogen und der Oberarm bewegt sich relativ zum Rumpf nach hinten. Wähle eine kontrollierbare, schmerzfreie Tiefe; nicht in die untere Position fallen. Beim Aufdrücken Ellbogen strecken und Oberarme zum Rumpf zurückführen. (OpenStax, Anatomy and Physiology 2e, §11.5; McKenzie et al. 2022)"
+  - "Trizeps streckt die Ellbogen; Pectoralis major und vorderer Deltoid wirken an der Oberarmführung mit. Rotatorenmanschette und Schulterblattmuskeln unterstützen die Gelenkkontrolle. (Anatomie: OpenStax §11.5, https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)"
+  - "In einer kleinen Studie mit 13 erfahrenen Männern unterschieden sich Bewegungswinkel und Spitzen-sEMG zwischen Bank-, Barren- und Ring-Dips. Ring-Dips sind koordinativ anspruchsvoller; daraus folgt kein Nachweis langfristiger Überlegenheit oder eines individuellen Verletzungsrisikos. (McKenzie et al. 2022)"
+  common_errors:
+  - "Ringe schwingen auseinander: Satz unterbrechen, Ringe näher am Körper führen und mit Fußunterstützung einen ruhigen Stütz üben."
+  - "Unkontrolliertes Fallen in die Tiefe: Bewegungsumfang reduzieren und den Abstieg abbremsen."
+  - "Schulterbeschwerden: Satz stoppen, Tiefe und Unterstützung prüfen; bei anhaltenden Beschwerden fachlich abklären."
+  tags: [unreviewed, wger, ci_enrichment, rings, stability]
+  wger_id: 501
+  wger_muscle_ids:
+    primary: [5]
+    secondary: []
+  external_ids:
+    wger: [501]
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger: ['501']
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-17T07:58:52+00:00'
+  enriched_at: '2026-12-17T07:58:52+00:00'
+  draft_note: "Wger 501 beschreibt Ring-Dips. Yuhonas Ring_Dips am Pin geprüft, nur Kandidat für manuelle Quellenentscheidung. Brust-Dips am Barren bleiben separat."
