@@ -11,8 +11,11 @@ origin: Dornfortsätze der unteren 6 Brustwirbel (Processus spinosi Th7-Th12), F
   Angulus inferior der Scapula
 insertion: Crista tuberculi minoris des Humerus
 innervation: Nervus thoracodorsalis (Segmente C6-C8)
-function: Adduktor und Innenrotator des Arms, Retroversion des Arms; unterstützt
-  bei fixiertem Oberarm das Anheben des Rumpfes.
+function: >-
+  Adduktor und Innenrotator des Arms, Retroversion des Arms; unterstützt bei fixiertem
+  Oberarm das Anheben des Rumpfes. Beim Rudern führt er den Oberarm nach hinten;
+  die Beteiligung hängt von Zugrichtung und Armstellung ab. Anatomie: OpenStax,
+  Anatomy and Physiology 2e, §11.5, https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs.
 viz:
   body_muscles:
     view: BACK

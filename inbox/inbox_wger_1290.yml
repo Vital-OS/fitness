@@ -1,0 +1,46 @@
+name: inbox_wger_1290
+description: Schrägbank-Kurzhantelrudern mit Brustauflage – Rumpfunterstützung und Zugführung
+enriched_at: '2026-12-18T07:20:11+00:00'
+exercises:
+- exercise_id: wger_1290
+  id: wger_1290
+  name: Schrägbank-Kurzhantelrudern mit Brustauflage
+  display_name: Schrägbank-Kurzhantelrudern mit Brustauflage
+  german: Schrägbank-Kurzhantelrudern mit Brustauflage
+  english: Chest Supported Incline Dumbbell Row
+  category: pull
+  type: compound
+  equipment: [bench, dumbbell]
+  primary_muscles: [201_latissimus_dorsi, 205_rhomboids, 202b_trapezius_middle]
+  secondary_muscles: [402_biceps_brachii, 403_brachialis, 303_posterior_deltoid]
+  stabilizers: [304_rotator_cuff]
+  movements: [shoulder_extension, scapular_retraction, elbow_flexion, horizontal_pull]
+  coaching_notes:
+  - "Bank so neigen, dass die Brust aufliegt und die Hanteln frei hängen. Füße stabil aufsetzen, Hanteln mit neutralem Griff halten. Die Auflage unterstützt den Rumpf. (Ausführung: Yuhonas, Dumbbell Incline Row, https://github.com/yuhonas/free-exercise-db; Anatomie: OpenStax §11.5)"
+  - "Ellbogen beugen und Oberarme nach hinten führen. Schulterblätter dürfen sich annähern und beim Absenken wieder nach vorn bewegen. Brust bleibt auf der Bank; Hanteln kontrolliert zurückführen. (OpenStax, Anatomy and Physiology 2e, §11.5: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)"
+  - "Latissimus unterstützt die Schulterextension, Rhomboiden und mittlerer Trapezius die Retraktion der Scapula. Bizeps und Brachialis beugen den Ellbogen; der hintere Deltoid führt den Oberarm nach hinten. Zugrichtung und Ellbogenstellung beeinflussen die Beteiligung. (OpenStax §11.5)"
+  - "Die Brustauflage verändert die äußere Unterstützung gegenüber freiem vorgebeugtem Rudern. Fenwick et al. untersuchten andere Ruderformen und fanden unterschiedliche Rumpfaktivierung und Wirbelsäulenlasten; die Studie prüfte diese Bankvariante nicht direkt. (Fenwick et al. 2009, https://doi.org/10.1519/JSC.0b013e3181b07334)"
+  common_errors:
+  - "Brust hebt von der Bank ab: Gewicht reduzieren und die Auflage während des Zugs beibehalten."
+  - "Hanteln werden mit Schwung hochgerissen: Zug kontrollieren, Last reduzieren und den Rückweg bremsen."
+  - "Schultern ziehen zur Ohrregion: Griff und Zugbahn prüfen, Hals entspannt halten; Schulterblätter frei bewegen lassen."
+  - "Bank oder Hanteln stoßen an: Neigung und Stand so anpassen, dass der Bewegungsweg frei bleibt."
+  tags: [unreviewed, wger, ci_enrichment, chest_supported, horizontal_pull]
+  wger_id: 1290
+  wger_muscle_ids:
+    primary: [1, 12, 9]
+    secondary: []
+  external_ids:
+    wger: [1290]
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger: ['1290']
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-18T07:20:11+00:00'
+  enriched_at: '2026-12-18T07:20:11+00:00'
+  draft_note: "Wger 1290 beschreibt Brustauflage an der Schrägbank. Yuhonas Dumbbell_Incline_Row am Pin geprüft; möglicher Kandidat zur manuellen Quellenentscheidung, nicht zusammengeführt."
