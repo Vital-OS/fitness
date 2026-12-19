@@ -8,8 +8,8 @@ aliases: [erector spinae, lumbar, lower-back]
 origin: Sakrum, Ilium, Dornfortsätze der Lendenwirbel
 insertion: Rippen, Processus transversi der Wirbel, Os occipitale
 innervation: Rami dorsales der Spinalnerven (C1-S5)
-function: Hält die Wirbelsäule in aufrechter Position gegen die Schwerkraft und
-  verhindert ein Einknicken des Oberkörpers.
+function: >-
+  Erzeugt Streckmomente an der Wirbelsäule und wirkt bei belasteter Rumpfvorneigung einer weiteren Beugung entgegen. Beim Kreuzheben stabilisiert die Muskelgruppe den Rumpf zusammen mit der Bauchmuskulatur.
 viz:
   body_muscles:
     view: BACK
