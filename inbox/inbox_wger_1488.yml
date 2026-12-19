@@ -1,0 +1,50 @@
+name: inbox_wger_1488
+description: 'Inbox-Draft: Klimmzüge im weiten Griff (Muskeln ergänzt)'
+generated_at: '2026-12-19T12:00:00Z'
+exercises:
+- exercise_id: wger_1488
+  id: wger_1488
+  wger_id: 1488
+  display_name: Klimmzüge (weiter Griff)
+  name: Klimmzüge (weiter Griff)
+  german: Klimmzüge (weiter Griff)
+  english: Wide-Grip Pull-Up
+  category: pull
+  equipment:
+  - pull_up_bar
+  - bodyweight
+  primary_muscles:
+  - 201_latissimus_dorsi
+  - 207_teres_major
+  secondary_muscles:
+  - 402_biceps_brachii
+  - 403_brachialis
+  - 404_brachioradialis
+  - 205_rhomboids
+  - 202b_trapezius_middle
+  - 202c_trapezius_lower
+  - 303_posterior_deltoid
+  stabilizers:
+  - 304_rotator_cuff
+  - 405_forearm_flexors
+  - 501_rectus_abdominis
+  - 504_transverse_abdominis
+  - 206_erector_spinae
+  coaching_notes:
+  - Obergriff deutlich breiter als schulterbreit; der Zug geht stärker in Latissimus und Teres major,
+    der Bizeps hilft weniger als im engeren Griff.
+  - Ellbogen nach unten und seitlich zur Hüfte ziehen, Brust zur Stange führen.
+  - Der weite Griff verkürzt den Weg und belastet die Schultern stärker — Schulterblätter aktiv halten.
+  common_errors:
+  - Schwung aus Hüfte und Beinen statt aus Rumpfspannung.
+  - Passiver Hang mit hochgezogenen Schultern; Schulterblätter nicht aktiv nach unten setzen.
+  - Unten nicht bis zur vollen Ellbogenstreckung ablassen oder oben das Kinn nur nach vorn schieben.
+  - Griff so weit, dass die Schultern nach vorn kippen.
+  tags:
+  - unreviewed
+  - wger
+  - muskeln_korrigiert
+  source: unreviewed
+  review_state:
+    status: draft
+    ai_reviewed: false

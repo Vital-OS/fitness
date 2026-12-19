@@ -101,8 +101,8 @@ exercises:
     - 2
     secondary: []
 - exercise_id: wger_1769
-  display_name: ROC-IT Pec Fly machine legs
-  german: ROC-IT Pec Fly machine legs
+  display_name: Pec Fly Machine
+  german: Pec Fly Machine
   category: arms
   primary_muscles:
   - 101_pectoralis_major
@@ -110,7 +110,7 @@ exercises:
   - 301_anterior_deltoid
   equipment: []
   coaching_notes:
-  - ROC-IT Pec Fly machine legs - imported from Obsidian workout log
+  - Pec Fly Machine - imported from Obsidian workout log
   tags:
   - unreviewed
   - wger
@@ -1926,8 +1926,8 @@ exercises:
     secondary:
     - 1
 - exercise_id: wger_1774
-  display_name: Hoist Fitness Lateral Raise
-  german: Hoist Fitness Lateral Raise
+  display_name: Lateral Raise Machine
+  german: Lateral Raise Machine
   category: arms
   primary_muscles:
   - 302_lateral_deltoid
@@ -1938,7 +1938,7 @@ exercises:
   - 303_posterior_deltoid
   equipment: []
   coaching_notes:
-  - Hoist Fitness Lateral Raise - imported from Obsidian workout log
+  - Lateral Raise Machine - imported from Obsidian workout log
   tags:
   - unreviewed
   - wger
@@ -8207,15 +8207,15 @@ exercises:
     - 3
     secondary: []
 - exercise_id: wger_1789
-  display_name: Hoist ROC-IT Leg Extension
-  german: Hoist ROC-IT Leg Extension
+  display_name: Leg Extension Machine
+  german: Leg Extension Machine
   category: arms
   primary_muscles:
   - 601_quadriceps_femoris
   secondary_muscles: []
   equipment: []
   coaching_notes:
-  - Hoist ROC-IT Leg Extension - imported from Obsidian workout log
+  - Leg Extension Machine - imported from Obsidian workout log
   tags:
   - unreviewed
   - wger

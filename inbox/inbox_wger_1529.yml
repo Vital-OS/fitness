@@ -1,0 +1,47 @@
+name: inbox_wger_1529
+description: 'Inbox-Draft: Klimmzüge im neutralen Griff (Muskeln ergänzt)'
+generated_at: '2026-12-19T12:00:00Z'
+exercises:
+- exercise_id: wger_1529
+  id: wger_1529
+  wger_id: 1529
+  display_name: Klimmzüge (neutraler Griff)
+  name: Klimmzüge (neutraler Griff)
+  german: Klimmzüge (neutraler Griff)
+  english: Neutral-Grip Pull-Up
+  category: pull
+  equipment:
+  - pull_up_bar_neutral_grip
+  - bodyweight
+  primary_muscles:
+  - 201_latissimus_dorsi
+  - 402_biceps_brachii
+  - 403_brachialis
+  secondary_muscles:
+  - 207_teres_major
+  - 205_rhomboids
+  - 202b_trapezius_middle
+  - 202c_trapezius_lower
+  - 404_brachioradialis
+  - 303_posterior_deltoid
+  stabilizers:
+  - 304_rotator_cuff
+  - 405_forearm_flexors
+  - 501_rectus_abdominis
+  - 504_transverse_abdominis
+  - 206_erector_spinae
+  coaching_notes:
+  - Handflächen zeigen zueinander; schultergünstigster Griff mit starker Beteiligung von Bizeps und Brachialis.
+  - Aktiv hängen, Ellbogen nach unten und hinten ziehen, kontrolliert ablassen.
+  common_errors:
+  - Schwung aus Hüfte und Beinen statt aus Rumpfspannung.
+  - Passiver Hang mit hochgezogenen Schultern; Schulterblätter nicht aktiv nach unten setzen.
+  - Unten nicht bis zur vollen Ellbogenstreckung ablassen oder oben das Kinn nur nach vorn schieben.
+  tags:
+  - unreviewed
+  - wger
+  - muskeln_korrigiert
+  source: unreviewed
+  review_state:
+    status: draft
+    ai_reviewed: false

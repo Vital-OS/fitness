@@ -11,6 +11,10 @@ exercises:
   id: wide_grip_chin_up
   german: Weiter Untergriff-Klimmzug
   english: Wide Grip Chin-Up
+  aliases:
+  - Wide chin ups
+  - Wide chin-ups
+  - Weite Chin-Ups
   category: pull
   equipment:
   - pull-up bar
