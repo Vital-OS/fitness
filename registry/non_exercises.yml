@@ -22,3 +22,66 @@ entries:
       und erzeugte den Inbox-Draft inbox_wger_529.yml.
     decided_by: Daniel
     decided_at: '2026-11-01'
+  - exercise_id: wger_1143
+    wger_id: 1143
+    name: Back extensión
+    reason: >
+      Spanischer Name (Katalog ist de/en).
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1120
+    wger_id: 1120
+    name: Remo maquina agarre estrecho supino
+    reason: >
+      Portugiesisch/Spanisch (Katalog ist de/en).
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1260
+    wger_id: 1260
+    name: Remo alto polea alta
+    reason: >
+      Spanischer Name (Katalog ist de/en).
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1505
+    wger_id: 1505
+    name: Elevación lateral polea
+    reason: >
+      Spanischer Name (Katalog ist de/en).
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1602
+    wger_id: 1602
+    name: Supino inclinado
+    reason: >
+      Portugiesischer Name (Katalog ist de/en).
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1760
+    wger_id: 1760
+    name: Curl De Muñeca Con Barra
+    reason: >
+      Spanischer Name (Katalog ist de/en).
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1768
+    wger_id: 1768
+    name: Sample Exercise
+    reason: >
+      Platzhalter aus dem Obsidian-Import, keine Übung.
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_1790
+    wger_id: 1790
+    name: Incline trademeal walking
+    reason: >
+      Gehen auf dem Laufband ist eine Aktivität (Activity-Addon), keine Übung.
+    decided_by: Daniel
+    decided_at: '2026-12-19'
+  - exercise_id: wger_152
+    wger_id: 152
+    name: Chin-ups
+    reason: >
+      Ohne jede Muskelangabe; yuhonas_chin-up deckt dieselbe Übung vollständig ab.
+    decided_by: Daniel
+    decided_at: '2026-12-19'

@@ -1,0 +1,49 @@
+name: inbox_wger_1567
+description: 'Inbox-Draft: L-Sit-Klimmzug (Muskeln ergänzt)'
+generated_at: '2026-12-19T12:00:00Z'
+exercises:
+- exercise_id: wger_1567
+  id: wger_1567
+  wger_id: 1567
+  display_name: L-Sit Pull-ups
+  name: L-Sit Pull-ups
+  german: L-Sit-Klimmzug
+  english: L-Sit Pull-Up
+  category: pull
+  equipment:
+  - pull_up_bar
+  - bodyweight
+  primary_muscles:
+  - 201_latissimus_dorsi
+  - 402_biceps_brachii
+  secondary_muscles:
+  - 207_teres_major
+  - 205_rhomboids
+  - 202b_trapezius_middle
+  - 202c_trapezius_lower
+  - 403_brachialis
+  - 404_brachioradialis
+  - 501_rectus_abdominis
+  - 607_iliopsoas
+  stabilizers:
+  - 504_transverse_abdominis
+  - 502_obliquus_externus
+  - 405_forearm_flexors
+  coaching_notes:
+  - Klimmzug im Obergriff, die Beine bleiben dabei gestreckt und waagerecht vor dem Körper (L-Position).
+  - Rumpf und Hüftbeuger halten die Beine oben; kein Pendeln, Becken nicht abkippen.
+  - Deutlich anspruchsvoller als der normale Klimmzug, weil der Rumpf dauerhaft gegen die Schwerkraft
+    arbeitet.
+  common_errors:
+  - Schwung aus Hüfte und Beinen statt aus Rumpfspannung.
+  - Passiver Hang mit hochgezogenen Schultern; Schulterblätter nicht aktiv nach unten setzen.
+  - Unten nicht bis zur vollen Ellbogenstreckung ablassen oder oben das Kinn nur nach vorn schieben.
+  - Beine sinken während des Zuges ab.
+  tags:
+  - unreviewed
+  - wger
+  - muskeln_korrigiert
+  source: unreviewed
+  review_state:
+    status: draft
+    ai_reviewed: false

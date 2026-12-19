@@ -1,0 +1,34 @@
+name: inbox_wger_1334
+description: 'Inbox-Draft: Unterarm-Curls im Untergriff (Muskeln ergänzt)'
+generated_at: '2026-12-19T12:00:00Z'
+exercises:
+- exercise_id: wger_1334
+  id: wger_1334
+  wger_id: 1334
+  display_name: Forearm Curls (underhand grip)
+  name: Forearm Curls (underhand grip)
+  german: Unterarm-Curls im Untergriff
+  english: Wrist Curl (underhand)
+  category: arms
+  equipment:
+  - barbell
+  - dumbbell
+  primary_muscles:
+  - 405_forearm_flexors
+  secondary_muscles:
+  - 404_brachioradialis
+  stabilizers: []
+  coaching_notes:
+  - Unterarme auf Oberschenkeln oder Bank ablegen, Handgelenke ragen über den Rand, Handflächen nach oben.
+  - Nur aus dem Handgelenk beugen, das Gewicht kontrolliert absenken.
+  common_errors:
+  - Unterarme heben ab.
+  - Zu schwer, Bewegungsweg wird verkürzt.
+  tags:
+  - unreviewed
+  - wger
+  - muskeln_korrigiert
+  source: unreviewed
+  review_state:
+    status: draft
+    ai_reviewed: false

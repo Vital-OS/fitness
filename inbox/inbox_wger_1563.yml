@@ -1,0 +1,46 @@
+name: inbox_wger_1563
+description: 'Inbox-Draft: Unterstützter Klimmzug im Untergriff (Muskeln ergänzt)'
+generated_at: '2026-12-19T12:00:00Z'
+exercises:
+- exercise_id: wger_1563
+  id: wger_1563
+  wger_id: 1563
+  display_name: Assisted chin-ups
+  name: Assisted chin-ups
+  german: Unterstützter Klimmzug im Untergriff
+  english: Assisted Chin-Up
+  category: pull
+  equipment:
+  - assisted_pull_up_machine
+  primary_muscles:
+  - 201_latissimus_dorsi
+  - 402_biceps_brachii
+  - 403_brachialis
+  secondary_muscles:
+  - 207_teres_major
+  - 205_rhomboids
+  - 202b_trapezius_middle
+  - 202c_trapezius_lower
+  - 404_brachioradialis
+  - 303_posterior_deltoid
+  stabilizers:
+  - 405_forearm_flexors
+  - 501_rectus_abdominis
+  - 504_transverse_abdominis
+  - 206_erector_spinae
+  coaching_notes:
+  - Untergriff schulterbreit; die Maschine nimmt einen Teil des Körpergewichts ab (Gegengewicht oder Band).
+  - Aktiv hängen, Ellbogen Richtung Hüfte ziehen, bis das Kinn über der Stange ist, kontrolliert ablassen.
+  - Unterstützung schrittweise reduzieren, bis freie Chin-ups möglich sind.
+  common_errors:
+  - Schwung aus Hüfte und Beinen statt aus Rumpfspannung.
+  - Passiver Hang mit hochgezogenen Schultern; Schulterblätter nicht aktiv nach unten setzen.
+  - Unten nicht bis zur vollen Ellbogenstreckung ablassen oder oben das Kinn nur nach vorn schieben.
+  tags:
+  - unreviewed
+  - wger
+  - muskeln_korrigiert
+  source: unreviewed
+  review_state:
+    status: draft
+    ai_reviewed: false

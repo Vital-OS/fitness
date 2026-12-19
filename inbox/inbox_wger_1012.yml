@@ -1,0 +1,37 @@
+name: inbox_wger_1012
+description: 'Inbox-Draft: Abwechselnde Kurzhantel-Curls (Muskeln ergänzt)'
+generated_at: '2026-12-19T12:00:00Z'
+exercises:
+- exercise_id: wger_1012
+  id: wger_1012
+  wger_id: 1012
+  display_name: Abwechselnde Bizepscurls
+  name: Abwechselnde Bizepscurls
+  german: Abwechselnde Bizepscurls
+  english: Alternating Dumbbell Curl
+  category: arms
+  equipment:
+  - dumbbell
+  primary_muscles:
+  - 402_biceps_brachii
+  secondary_muscles:
+  - 403_brachialis
+  - 404_brachioradialis
+  - 405_forearm_flexors
+  stabilizers:
+  - 301_anterior_deltoid
+  - 304_rotator_cuff
+  coaching_notes:
+  - Kurzhanteln im Untergriff, die Arme curlen abwechselnd; Oberarme bleiben am Körper.
+  - Oben das Handgelenk gerade halten, unten die Arme fast ganz strecken.
+  common_errors:
+  - Oberkörper schwingt mit.
+  - Ellbogen wandern nach vorn.
+  tags:
+  - unreviewed
+  - wger
+  - muskeln_korrigiert
+  source: unreviewed
+  review_state:
+    status: draft
+    ai_reviewed: false
