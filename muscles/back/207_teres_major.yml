@@ -10,3 +10,5 @@ viz:
   body_muscles:
     view: BACK
     ids: [lats-upper-left, lats-upper-right]
+function: >-
+  Adduktion, Innenrotation und Extension des Oberarms im Schultergelenk. Beim vertikalen Zug unterstützt der Muskel die Bewegung des Oberarms zum Rumpf. Quelle: OpenStax, Anatomy and Physiology 2e, 11.5: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
