@@ -1,0 +1,94 @@
+name: inbox_wger_184
+description: 'Inbox-Draft: Kreuzheben mit Langhantel; Schwerpunkt Startposition und Lastführung.'
+enriched_at: '2026-12-19T07:50:31+00:00'
+exercises:
+- exercise_id: wger_184
+  id: wger_184
+  name: Kreuzheben mit Langhantel
+  display_name: Kreuzheben mit Langhantel
+  german: Kreuzheben mit Langhantel
+  english: Barbell Deadlift
+  category: pull
+  type: compound
+  equipment:
+  - barbell
+  primary_muscles:
+  - 603_gluteus_maximus
+  - 604_hamstrings
+  - 601_quadriceps_femoris
+  secondary_muscles:
+  - 602_adductors
+  stabilizers:
+  - 206_erector_spinae
+  - 201_latissimus_dorsi
+  - 202_trapezius
+  - 405_forearm_flexors
+  - 501_rectus_abdominis
+  - 504_transverse_abdominis
+  movements:
+  - hip_extension
+  - knee_extension
+  - hip_hinge
+  - spinal_stabilization
+  coaching_notes:
+  - 'Konventionelle Ausführung: Füße etwa hüftbreit, Stange über dem Mittelfuß, Griff knapp außerhalb der Beine.
+    Arme lang halten und den Rumpf vor dem Zug anspannen.'
+  - Hüfte und Knie beim Aufrichten strecken; Stange nahe am Körper führen. Aufrecht abschließen ohne zurückzulehnen.
+    Zum Absetzen zuerst Hüfte nach hinten führen, nach Passieren der Knie diese beugen.
+  - 'Einstieg mit leichter Last und geeigneter Stangenhöhe. Hüft- und Knieposition individuell anpassen. Biomechanik:
+    Escamilla et al. 2000, https://doi.org/10.1097/00005768-200007000-00013; Anatomie: OpenStax https://openstax.org/books/anatomy-and-physiology-2e/pages/11-introduction'
+  common_errors:
+  - 'Stange driftet nach vorn: Position über dem Mittelfuß prüfen und Last nah führen.'
+  - 'Hüfte steigt vor dem Abheben stark an: Vorspannung und Starthöhe prüfen, Last reduzieren.'
+  - 'Ruckartiger Zug oder abrupte Änderung der Rumpfposition: Spannung vor dem Abheben aufbauen und leichter
+    üben.'
+  - 'Zurücklehnen im Stand: aufrecht abschließen, ohne die Lendenwirbelsäule zu überstrecken.'
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  - startposition
+  - lastfuehrung
+  wger_id: 184
+  wger_muscle_ids:
+    primary:
+    - 12
+    secondary:
+    - 8
+  external_ids:
+    wger:
+    - 184
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger:
+      - '184'
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-19T07:50:31+00:00'
+  enriched_at: '2026-12-19T07:50:31+00:00'
+  draft_note: 'Wger-Rohling ist allgemein Kreuzheben; konventionelle Langhanteltechnik als Coaching-Beispiel.
+    Yuhonas Barbell_Deadlift ist am Pin f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5 ein möglicher Kandidat, keine
+    bestätigte Quellenzuordnung. Coach prüft die Zuordnung. Anatomie und Technik: OpenStax Anatomy and Physiology
+    2e Kap. 11; Escamilla et al. 2000 und 2002, https://doi.org/10.1097/00005768-200007000-00013 und https://doi.org/10.1097/00005768-200204000-00019.
+    Begriffe und Muskelzuordnung zur Prüfung.'
+  source_snapshot:
+    wger:
+      wger_id: 184
+      wger_muscle_ids:
+        primary:
+        - 12
+        secondary:
+        - 8
+      original_description:
+      - 'Stelle dich mit etwas mehr als schulterbreitem Stand vor der Stange, die Füße zeigen leicht nach außen,
+        die Stange ist direkt darüber und sehr nahe am Schienbein. Beuge die Knie (zeigen ebenfalls etwas nach
+        außen) und neige den Oberkörper (bleibt während der ganzen Übung gerade). Greife die Stange schulterbreit
+        mit einem Unter- und einem Obergriff.
+
+        Ziehe nun die Stange nach oben. An der höchsten Stelle mache ein leichtes Hohlkreuz und drücke die
+        Schultern nach hinten. Gehe wieder runter, wobei du darauf achtest, dass der Rücken gerade bleibt und
+        sich nicht krümmt. Du kannst unten angekommen eine kleine Pause einlegen oder sofort weitermachen.'
