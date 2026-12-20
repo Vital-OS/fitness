@@ -10,3 +10,5 @@ viz:
   body_muscles:
     view: FRONT
     ids: [forearm-left, forearm-right]
+function: >-
+  Beugt das Ellenbogengelenk bei neutralem, proniertem oder supiniertem Unterarm. Beim Klimmzug beteiligt er sich an der Ellenbogenbeugung. Quelle: Lung, Ekblad und Bisogno, Anatomy, Shoulder and Upper Limb, Forearm Brachioradialis Muscle, StatPearls: https://www.ncbi.nlm.nih.gov/books/NBK526110/
