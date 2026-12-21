@@ -2094,7 +2094,9 @@ exercises:
   category: arms
   primary_muscles:
   - 402_biceps_brachii
-  secondary_muscles: []
+  secondary_muscles:
+  - 403_brachialis
+  - 404_brachioradialis
   equipment:
   - dumbbell
   coaching_notes:
