@@ -20,8 +20,6 @@ origin: 'Caput longum: Tuberculum infraglenoidale der Scapula. Caput laterale: L
   des Sulcus nervi radialis).'
 insertion: Olecranon der Ulna.
 innervation: Nervus radialis (C6-C8).
-function: 'Extension im Ellbogengelenk durch Caput longum, laterale und mediale. Das Caput longum entspringt
-  an der Scapula und überquert zusätzlich das Schultergelenk (Beitrag zu Extension/Adduktion). Beim Dip
-  bedeutet Muskelaktivität des langen Kopfes nicht, dass er die Schulter-Flexionsbewegung allein erzeugt.
-  Anatomie: OpenStax: Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs.
-  https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+function: |-
+  Extension im Ellbogengelenk durch Caput longum, laterale und mediale. Das Caput longum entspringt an der Scapula und überquert zusätzlich das Schultergelenk (Beitrag zu Extension/Adduktion). Beim Dip bedeutet Muskelaktivität des langen Kopfes nicht, dass er die Schulter-Flexionsbewegung allein erzeugt. Anatomie: OpenStax: Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+  Beim engen Bankdrücken streckt der Trizeps die Ellenbogen. In einer akuten EMG-Studie war die Aktivität bei weitem Griff geringer als bei mittlerem oder engem Griff; daraus folgt kein Nachweis langfristigen Wachstums. Saeterbakken et al. (2021): https://doi.org/10.3390/ijerph18126444
