@@ -1,0 +1,93 @@
+name: inbox_wger_76
+description: 'Inbox-Draft: Enges Bankdrücken mit Langhantel; Griffweite und Belastungssteuerung.'
+enriched_at: '2026-12-21T07:23:16Z'
+exercises:
+- exercise_id: wger_76
+  id: wger_76
+  name: Enges Bankdrücken mit Langhantel
+  display_name: Enges Bankdrücken mit Langhantel
+  german: Enges Bankdrücken mit Langhantel
+  english: Close-Grip Barbell Bench Press
+  aliases:
+  - Bankdrücken eng
+  - Close-Grip Bench Press
+  category: push
+  type: compound
+  equipment:
+  - barbell
+  - bench
+  primary_muscles:
+  - 401_triceps_brachii
+  - 101_pectoralis_major
+  secondary_muscles:
+  - 301_anterior_deltoid
+  stabilizers:
+  - 304_rotator_cuff
+  - 205_rhomboids
+  - 202b_trapezius_middle
+  - 405_forearm_flexors
+  movements:
+  - horizontal_press
+  - elbow_extension
+  - shoulder_horizontal_adduction
+  coaching_notes:
+  - Bank und Ablagen einstellen, Sicherheitsarme oder Hilfsperson nutzen. Füße stabil aufsetzen und Schulterblätter
+    bequem auf der Bank positionieren.
+  - Etwa schulterbreit greifen, Daumen um die Stange. Handgelenke über den Unterarmen halten. Kontrolliert
+    ausheben und zur mittleren bis unteren Brust absenken.
+  - Ellenbogen in einer komfortablen Bahn beugen, nicht gewaltsam an den Rumpf pressen. Nach oben und leicht
+    zurück in Richtung Schulterlinie drücken und sicher einhängen.
+  - Last für die enge Variante separat bestimmen. Als Praxisbeispiel 2–3 Sätze mit 6–10 kontrollierten Wiederholungen
+    und etwa zwei Wiederholungen in Reserve; erst bei stabiler Technik steigern.
+  - Saeterbakken et al. (2021) fanden bei 28 Männern niedrigere 6-RM-Lasten bei engem als bei mittlerem oder
+    weitem Griff. Akute EMG-Messung ist kein Nachweis langfristigen Muskelwachstums. https://doi.org/10.3390/ijerph18126444
+  - 'Anatomie: OpenStax, Anatomy and Physiology 2e, 11.5. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+  common_errors:
+  - 'Extrem enger Griff und abgeknickte Handgelenke: Griff etwas verbreitern und Last über dem Unterarm ausrichten.'
+  - 'Ellenbogen starr anpressen: komfortable Bahn zulassen und Unterarmposition prüfen.'
+  - 'Stange prallt auf der Brust ab: Last reduzieren und Kontakt kontrollieren.'
+  - 'Technik bricht bei der gewohnten Last ein: Arbeitsgewicht für die enge Variante neu bestimmen.'
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  - close_grip
+  - belastungssteuerung
+  wger_id: 76
+  wger_muscle_ids: &id001
+    primary:
+    - 5
+    secondary:
+    - 2
+    - 4
+  external_ids:
+    wger:
+    - 76
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger:
+      - '76'
+    variant_note: Enges Langhantel-Bankdrücken. Yuhonas Close-Grip_Barbell_Bench_Press ist ein Kandidat zur
+      manuellen Quellenprüfung; keine automatische Fusion.
+  source_snapshot:
+    wger:
+      wger_id: 76
+      wger_muscle_ids: *id001
+      original_description:
+      - 'Aufbau: Lege dich flach auf die Bank und greife die Stange schulterbreit (enger als beim normalen
+        Bankdrücken).
+
+        Abwärtsbewegung: Senke die Stange kontrolliert zu deiner unteren Brust.
+
+        Technik: Halte deine Ellbogen eng am Oberkörper, lass sie nicht nach außen wandern.
+
+        Aufwärtsbewegung: Drücke die Stange gerade nach oben und spanne oben deinen Trizeps an.'
+  source_review_required: true
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-21T07:23:16Z'
+  enriched_at: '2026-12-21T07:23:16Z'
