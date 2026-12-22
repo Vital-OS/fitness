@@ -1,0 +1,98 @@
+name: inbox_wger_977
+description: 'Inbox-Draft: Box-Kniebeuge, Boxkontakt und Spannung.'
+enriched_at: '2026-12-22T07:52:06Z'
+exercises:
+- exercise_id: wger_977
+  id: wger_977
+  name: Box-Kniebeuge
+  display_name: Box-Kniebeuge
+  german: Box-Kniebeuge
+  english: Box Squat
+  category: squat
+  type: compound
+  equipment:
+  - box
+  primary_muscles:
+  - 601_quadriceps_femoris
+  - 603_gluteus_maximus
+  secondary_muscles:
+  - 604_hamstrings
+  - 702_soleus
+  stabilizers:
+  - 206_erector_spinae
+  - 504_transverse_abdominis
+  movements:
+  - knee_extension
+  - hip_extension
+  - ankle_plantarflexion
+  coaching_notes:
+  - Eine stabile, rutschfeste Box wählen. Zunächst ohne Zusatzlast üben; bei Langhantel Sicherheitsablagen
+    einstellen.
+  - Füße bequem aufsetzen, Rumpf anspannen. Hüfte und Knie beugen und kontrolliert zur Box absenken. Sanft
+    berühren oder kurz sitzen; Spannung halten und nicht zurückrollen.
+  - Über den ganzen Fuß aufstehen und Hüfte und Knie strecken. Boxhöhe und Kontaktart im Protokoll festhalten.
+  - Box- und freie Kniebeuge können sich auch in Standbreite und Rumpfposition unterscheiden. Swinton et al.
+    (2012) untersuchten 12 männliche Kraftdreikämpfer; Unterschiede sind nicht allein dem Boxkontakt zuzuschreiben.
+    https://doi.org/10.1519/JSC.0b013e3182577067
+  - 'Anatomie: OpenStax, Anatomy and Physiology 2e, 11.6. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-the-lower-limbs'
+  common_errors:
+  - 'Auf die Box fallen: Höhe und Last anpassen, Absenken verlangsamen.'
+  - 'Zurückrollen: Boxposition prüfen, Rumpfspannung halten und ohne Schwung aufstehen.'
+  - 'Fersen oder Zehen heben ab: Stand und Boxhöhe anpassen, Druck über den ganzen Fuß verteilen.'
+  - 'Rumpf knickt ein: Last reduzieren und mit höherer Box üben.'
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  - box_squat
+  - technik
+  wger_id: 977
+  wger_muscle_ids: &id001
+    primary:
+    - 8
+    - 10
+    - 15
+    secondary: []
+  external_ids:
+    wger:
+    - 977
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger:
+      - '977'
+    variant_note: Box-Kniebeuge; Yuhonas Box_Squat ist ein Kandidat zur manuellen Quellenprüfung, keine automatische
+      Fusion.
+  source_snapshot:
+    wger:
+      wger_id: 977
+      wger_muscle_ids: *id001
+      original_description:
+      - 'Box aufstellen: Positioniere die Box hinter dir, etwa 90 cm von einem Kniebeugenständer entfernt,
+        falls du eine Langhantel verwendest. Wähle eine Höhe, bei der du dich absenken und mit geradem Rücken
+        die Gesäßmuskulatur sanft auf der Box auftippen kannst.
+
+        Mit korrekter Haltung stehen: Stehe mit schulterbreit aufgestellten Füßen, die Fußspitzen leicht nach
+        außen gedreht. Spanne deinen Rumpf an und halte den Rücken neutral. Wenn du eine Langhantel verwendest,
+        lege sie auf Schulterhöhe ab.
+
+        Absenken: Setze dich nach hinten, als würdest du dich auf einen Stuhl setzen, beuge die Knie und senke
+        die Hüfte zur Box ab. Halte deinen Rumpf angespannt und den Rücken während der gesamten Bewegung gerade.
+
+        Kontrolliertes Absenken: Senke dich kontrolliert ab, bis deine Gesäßmuskulatur die Box sanft berührt.
+        Lass dich nicht fallen.
+
+        Innehalten und hochdrücken: Halte unten kurz inne, mit geradem Rücken und angespanntem Rumpf. Drücke
+        dich dann über die Fersen wieder in die Ausgangsposition hoch.
+
+
+        Verbesserungen bei Koordination, Gleichgewicht und Ausdauer, Straffung der Bein- und Gesäßmuskulatur
+        sowie eine allgemeine Steigerung der Knochendichte, die das Risiko einer Osteoporose verringert.'
+  source_review_required: true
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-22T07:52:06Z'
+  enriched_at: '2026-12-22T07:52:06Z'

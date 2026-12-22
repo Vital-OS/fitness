@@ -8,7 +8,9 @@ aliases: [quads, quadriceps, quadrizeps, quadriceps femoris]
 origin: Femur und Spina iliaca anterior inferior.
 insertion: Tuberositas tibiae (über Patellarsehne).
 innervation: Nervus femoralis (L2-L4).
-function: Streckung im Kniegelenk.
+function: |-
+  Streckung im Kniegelenk.
+  Beim Aufstehen aus der Box-Kniebeuge streckt der Quadrizeps das Knie. Anatomie: OpenStax, Anatomy and Physiology 2e, 11.6. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-the-lower-limbs
 viz:
   body_muscles:
     view: FRONT
