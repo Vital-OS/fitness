@@ -1,0 +1,77 @@
+name: inbox_wger_20
+description: 'Inbox-Draft: Arnold Press, Rotationsführung'
+enriched_at: '2026-12-23T07:22:00Z'
+exercises:
+- exercise_id: wger_20
+  id: wger_20
+  name: Arnold Press
+  display_name: Arnold Press
+  german: Arnold Press
+  english: Arnold Press
+  category: push
+  type: compound
+  equipment:
+  - dumbbell
+  primary_muscles:
+  - 301_anterior_deltoid
+  - 302_lateral_deltoid
+  secondary_muscles:
+  - 401_triceps_brachii
+  stabilizers:
+  - 304_rotator_cuff
+  - 105_serratus_anterior
+  - 202_trapezius
+  - 504_transverse_abdominis
+  movements:
+  - shoulder_flexion
+  - shoulder_abduction
+  - elbow_extension
+  coaching_notes:
+  - Leichte Kurzhanteln vor den Schultern halten, Handflächen zum Körper. Rumpf stabilisieren.
+  - Oberarme kontrolliert anheben und nach außen führen, Hände nach vorn drehen und komfortabel hochdrücken.
+    Schulterblätter dürfen aufwärts rotieren.
+  - Kontrolliert zurückführen. Die Drehung verteilt sich auf Schulter und Unterarm; nicht im Ellenbogen erzwingen.
+  - 'Bei eingeschränkter komfortabler Rotation normales Schulterdrücken wählen. Anatomie: OpenStax Anatomy
+    and Physiology 2e, 11.5. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+  common_errors:
+  - 'Hohlkreuz: Last reduzieren und Rumpf stabilisieren.'
+  - 'Erzwungene Drehung: Bewegungsumfang reduzieren oder neutralen Griff wählen.'
+  - 'Hanteln driften: leichter üben und Unterarme kontrollieren.'
+  - 'Schmerzen: Bewegung beenden und beschwerdefreie Variante prüfen.'
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  - rotation
+  wger_id: 20
+  wger_muscle_ids: &id001
+    primary: []
+    secondary: []
+  external_ids:
+    wger:
+    - 20
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger:
+      - '20'
+    variant_note: Arnold Press; kein automatischer Quellenmerge.
+  source_snapshot:
+    wger:
+      wger_id: 20
+      wger_muscle_ids: *id001
+      original_description:
+      - 'Zwei Kurzhanteln mit den Handflächen nach innen vor der Brust halten, Ellbogen unterhalb der Handgelenke.
+
+        Ellbogen nach außen bringen und Hanteln über den Kopf heben. Drehung kommt aus dem Ellbogen, nicht
+        aus den Armen!
+
+        Wenn die Arme durchgestreckt sind, die gleiche Bewegung rückwärts ausführen.'
+  source_review_required: true
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-23T07:22:00Z'
+  enriched_at: '2026-12-23T07:22:00Z'
