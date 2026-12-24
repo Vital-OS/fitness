@@ -1,0 +1,77 @@
+name: inbox_wger_194
+description: 'Inbox-Draft: Barren-Dips, Schulterextension und Bewegungstiefe.'
+enriched_at: '2026-12-24T07:46:26Z'
+exercises:
+- exercise_id: wger_194
+  id: wger_194
+  name: Barren-Dips
+  display_name: Barren-Dips
+  german: Barren-Dips
+  english: Parallel Bar Dip
+  category: push
+  type: compound
+  equipment:
+  - parallel_bars
+  primary_muscles:
+  - 401_triceps_brachii
+  - 101_pectoralis_major
+  secondary_muscles:
+  - 301_anterior_deltoid
+  stabilizers:
+  - 304_rotator_cuff
+  - 105_serratus_anterior
+  - 504_transverse_abdominis
+  movements:
+  - elbow_extension
+  - shoulder_extension
+  - shoulder_adduction
+  coaching_notes:
+  - Feste Parallelbarren greifen und kontrolliert in den Stütz kommen; bei Bedarf Assistenz oder Fußunterstützung
+    nutzen.
+  - Ellenbogen beugen und nur so weit absenken, wie Schulter und Rumpf kontrollierbar bleiben.
+  - Ohne Schwung hochdrücken und Ellenbogen kontrolliert strecken. Tiefe schrittweise steigern, nicht erzwingen.
+  - McKenzie et al. verglichen Bench-, Bar- und Ring-Dips; Bench-Dips benötigten in der untersuchten Stichprobe
+    mehr Schulterextension. Akuter Variantenvergleich, keine individuelle Verletzungsprognose. https://doi.org/10.3390/ijerph192013211
+  common_errors:
+  - 'Unkontrolliert tief absenken: Bewegungsweg verkürzen und Unterstützung nutzen.'
+  - 'Schmerzhaftes Vorrollen der Schultern: Last reduzieren und schmerzfreien Umfang wählen.'
+  - 'Beinschwung: Wiederholung stoppen und Assistenz erhöhen.'
+  - 'Ellenbogen oben durchstoßen: Endstellung kontrollieren.'
+  tags:
+  - unreviewed
+  - wger
+  - ci_enrichment
+  - dips
+  - shoulder_extension
+  wger_id: 194
+  wger_muscle_ids: &id001
+    primary:
+    - 4
+    - 5
+    secondary:
+    - 5
+  external_ids:
+    wger:
+    - 194
+  source: unreviewed
+  schema_version: 2026-08-12.exercise-v1
+  origin:
+    type: external
+    source_refs:
+      wger:
+      - '194'
+  source_snapshot:
+    wger:
+      wger_id: 194
+      wger_muscle_ids: *id001
+      original_description:
+      - Greife die Stangen an einer engen Stelle und drücke dich hoch. Strecke dabei die Arme nicht ganz aus,
+        dann bleiben während des gesamten Bewegungablaufs die Muskeln immer unter Spannung. Beuge nun die Arme
+        und gehe so tief wie möglich runter, die Ellenbogen zeigen nach hinten. Du kannst an dieser Stelle
+        einige Sekunden bleiben, bevor du die Übung weitermachst.
+  source_review_required: true
+  review_state:
+    status: draft
+    ai_reviewed: false
+    enriched_at: '2026-12-24T07:46:26Z'
+  enriched_at: '2026-12-24T07:46:26Z'
