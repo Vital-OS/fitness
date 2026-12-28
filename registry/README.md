@@ -8,6 +8,7 @@ Lookup-Tabellen für externe Datenquellen. Kein Trainingslogik, nur Referenzdate
 | `wger_muscles.yml` | wger muscle_id → catalog muscle group | manuell |
 | `wger_catalog_index.yml` | wger_id → catalog_id (Merge-Kontrakt, nur kuratierte Exercises) | `fitness-agent export-wger-index` |
 | `yuhano_exercises_id.yml` | yuhonas exercise_id → name | manuell |
+| `external_corrections.yml` | ID-basierte Muskel-Korrekturen für falsche wger-/yuhonas-Rohdaten (überlebt Reimporte) | manuell, bei auffälligen Rohdaten ergänzen |
 
 ## wger_catalog_index.yml
 

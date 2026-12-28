@@ -1,0 +1,110 @@
+# Korrekturen für fehlerhafte Rohdaten aus wger/yuhonas (Muskeln).
+#
+# Warum eine Liste statt Editieren der Rohdaten: unreviewed_wger.yml und
+# vendor/free-exercise-db sind Import bzw. Upstream, ein Reimport würde jede Änderung
+# zurückdrehen. Diese Datei überlebt Reimporte und gilt überall, wo Rohdaten gelesen
+# werden (Bulk-Bundle der Apps, Quellen-Merge, Inbox-Entwurf).
+#
+# Matching ausschließlich über ID (wger_id bzw. yuhonas_id, ohne Beachtung der Groß-/
+# Kleinschreibung), nie über Namen.
+#
+# Felder je Eintrag:
+#   source             wger | yuhonas
+#   id                 wger_id bzw. yuhonas_id
+#   primary_muscles    ersetzt die Primärmuskeln (wger: KB-Muskel-IDs, yuhonas: yuhonas-Labels)
+#   secondary_muscles  optional, ersetzt die Sekundärmuskeln; ohne Angabe bleiben die bisherigen
+#                      erhalten, abzüglich der neuen Primärmuskeln
+#   add_secondary      optional, ergänzt Sekundärmuskeln (ohne Dubletten)
+#   reason             Pflicht, warum die Rohdaten falsch sind
+#
+# Referenz für die Kreuzheben-Familie: Expert-Eintrag 080 (Gesäß, Beinbeuger, Rückenstrecker
+# primär; Quadrizeps, Latissimus, Trapez, Unterarme sekundär).
+version: 1
+entries:
+  # ── yuhonas: Kreuzheben-Varianten, bei denen der Rücken/Gesäß fehlt oder falsch gewichtet ist
+  - {source: yuhonas, id: Barbell_Deadlift, primary_muscles: [lower back, glutes, hamstrings],
+     reason: "Konventionelles Kreuzheben: Gesäß und Beinbeuger sind Hauptarbeit, nur 'lower back' als primär unterschlägt sie."}
+  - {source: yuhonas, id: Axle_Deadlift, primary_muscles: [lower back, glutes, hamstrings],
+     reason: "Wie Barbell_Deadlift (Dicke Stange)."}
+  - {source: yuhonas, id: Deadlift_with_Bands, primary_muscles: [lower back, glutes, hamstrings],
+     reason: "Wie Barbell_Deadlift."}
+  - {source: yuhonas, id: Deadlift_with_Chains, primary_muscles: [lower back, glutes, hamstrings],
+     reason: "Wie Barbell_Deadlift."}
+  - {source: yuhonas, id: Deficit_Deadlift, primary_muscles: [lower back, glutes, hamstrings],
+     reason: "Wie Barbell_Deadlift."}
+  - {source: yuhonas, id: Reverse_Band_Deadlift, primary_muscles: [lower back, glutes, hamstrings],
+     add_secondary: [quadriceps, middle back, traps, forearms],
+     reason: "Wie Barbell_Deadlift; Quadrizeps, Rücken und Griff fehlten."}
+  - {source: yuhonas, id: Sumo_Deadlift, primary_muscles: [glutes, hamstrings, quadriceps, lower back],
+     add_secondary: [adductors, middle back, traps, forearms],
+     reason: "Sumo: nur 'hamstrings' als primär; Gesäß, Quadrizeps und Rückenstrecker tragen die Last."}
+  - {source: yuhonas, id: Sumo_Deadlift_with_Bands, primary_muscles: [glutes, hamstrings, quadriceps, lower back],
+     add_secondary: [adductors, middle back, traps, forearms],
+     reason: "Wie Sumo_Deadlift."}
+  - {source: yuhonas, id: Sumo_Deadlift_with_Chains, primary_muscles: [glutes, hamstrings, quadriceps, lower back],
+     add_secondary: [adductors, middle back, traps, forearms],
+     reason: "Wie Sumo_Deadlift."}
+  - {source: yuhonas, id: Reverse_Band_Sumo_Deadlift, primary_muscles: [glutes, hamstrings, quadriceps, lower back],
+     add_secondary: [adductors, middle back, traps, forearms],
+     reason: "Wie Sumo_Deadlift."}
+  - {source: yuhonas, id: Clean_Deadlift, primary_muscles: [glutes, hamstrings, lower back],
+     add_secondary: [quadriceps, middle back, traps, forearms],
+     reason: "Nur 'hamstrings' als primär; der Rückenstrecker trägt die Last."}
+  - {source: yuhonas, id: Snatch_Deadlift, primary_muscles: [glutes, hamstrings, lower back],
+     add_secondary: [quadriceps, middle back, traps, forearms],
+     reason: "Wie Clean_Deadlift."}
+  - {source: yuhonas, id: Trap_Bar_Deadlift, primary_muscles: [quadriceps, glutes, hamstrings],
+     add_secondary: [lower back, traps, forearms],
+     reason: "Rückenstrecker fehlte komplett."}
+  - {source: yuhonas, id: Rickshaw_Deadlift, primary_muscles: [quadriceps, glutes, hamstrings],
+     add_secondary: [lower back, traps, forearms],
+     reason: "Wie Trap_Bar_Deadlift."}
+  - {source: yuhonas, id: Car_Deadlift, primary_muscles: [quadriceps, glutes, hamstrings],
+     add_secondary: [lower back, traps, forearms],
+     reason: "Wie Trap_Bar_Deadlift."}
+
+  # ── wger: Kreuzheben mit leeren oder falschen Muskeln (KB-Muskel-IDs)
+  - {source: wger, id: 184,
+     primary_muscles: [603_gluteus_maximus, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 206_erector_spinae],
+     secondary_muscles: [601_quadriceps_femoris, 201_latissimus_dorsi, 202b_trapezius_middle, 405_forearm_flexors],
+     reason: "Kreuzheben: nur Latissimus primär, Gesäß sekundär, Beinbeuger und Rückenstrecker fehlten."}
+  - {source: wger, id: 189,
+     primary_muscles: [603_gluteus_maximus, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 206_erector_spinae],
+     secondary_muscles: [601_quadriceps_femoris, 201_latissimus_dorsi, 202b_trapezius_middle, 405_forearm_flexors],
+     reason: "Defizit-Kreuzheben ohne Primärmuskeln, Rückenstrecker nicht erfasst."}
+  - {source: wger, id: 484,
+     primary_muscles: [603_gluteus_maximus, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 206_erector_spinae],
+     secondary_muscles: [201_latissimus_dorsi, 202b_trapezius_middle, 405_forearm_flexors],
+     reason: "Rack Deadlift: nur Gesäß primär, Bizeps sekundär (falsch)."}
+  - {source: wger, id: 604,
+     primary_muscles: [603_gluteus_maximus, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 206_erector_spinae],
+     secondary_muscles: [601_quadriceps_femoris, 201_latissimus_dorsi, 405_forearm_flexors],
+     reason: "Speed Deadlift ohne Muskeln."}
+  - {source: wger, id: 1003,
+     primary_muscles: [603_gluteus_maximus, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 206_erector_spinae],
+     secondary_muscles: [601_quadriceps_femoris, 405_forearm_flexors],
+     reason: "Kettlebell-Kreuzheben ohne Muskeln."}
+  - {source: wger, id: 1355,
+     primary_muscles: [603_gluteus_maximus, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 206_erector_spinae],
+     secondary_muscles: [601_quadriceps_femoris, 201_latissimus_dorsi, 405_forearm_flexors],
+     reason: "Dumbbell Deadlift ohne Muskeln."}
+  - {source: wger, id: 630,
+     primary_muscles: [603_gluteus_maximus, 601_quadriceps_femoris, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus],
+     secondary_muscles: [206_erector_spinae, 602a_adductor_magnus, 405_forearm_flexors],
+     reason: "Sumo Kreuzheben: nur Quadrizeps primär."}
+  - {source: wger, id: 1088,
+     primary_muscles: [603_gluteus_maximus, 601_quadriceps_femoris, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus],
+     secondary_muscles: [206_erector_spinae, 602a_adductor_magnus, 405_forearm_flexors],
+     reason: "Sumo-Kreuzheben mit Kurzhantel ohne Muskeln."}
+  - {source: wger, id: 1543,
+     primary_muscles: [603_gluteus_maximus, 601_quadriceps_femoris, 604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus],
+     secondary_muscles: [206_erector_spinae, 602a_adductor_magnus, 405_forearm_flexors],
+     reason: "Sumo mit Kettlebell: Rückenstrecker fehlte."}
+  - {source: wger, id: 507,
+     primary_muscles: [604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 603_gluteus_maximus],
+     secondary_muscles: [206_erector_spinae, 602a_adductor_magnus],
+     reason: "Rumänisches Kreuzheben ohne Muskeln."}
+  - {source: wger, id: 1494,
+     primary_muscles: [604a_biceps_femoris, 604b_semitendinosus, 604c_semimembranosus, 603_gluteus_maximus],
+     secondary_muscles: [206_erector_spinae, 602a_adductor_magnus, 201_latissimus_dorsi],
+     reason: "RDL mit Langhantel: nur Latissimus primär."}
