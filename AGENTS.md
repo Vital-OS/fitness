@@ -1,5 +1,16 @@
 # catalog/kb
 
+## Dokumentationsvertrag
+
+- Jede Änderung an Datenformat, Taxonomie, Quellen, Review-Ablauf oder Repo-
+  Struktur wird im selben Commit dokumentiert.
+- Dieser Einstieg verweist auf [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+  Bestandsübersicht und Inbox-Vertrag stehen in [`README.md`](README.md) und
+  [`INBOX.md`](INBOX.md); `MANIFEST.yml` bleibt der Maschinen-Inventarvertrag.
+- Dieses Repo enthält KB-Daten, keinen Firebase- oder Cloud-Functions-Code.
+  Client-Integration und Firebase-Verträge werden im zuständigen App-Repo
+  dokumentiert, nicht hier dupliziert.
+
 LLM-/GitHub-Zugang: öffentliches Repo `https://github.com/nimmsel23/fitness` (lesen ohne Auth; Schreiben per GitHub-Connector).
 Maschinen-Index: `llms.txt`. Inventar: `MANIFEST.yml`.
 Upstream-Bulk yuhonas: Submodul `vendor/free-exercise-db` (Pin `yuhonas.ref`) — nach Clone `git submodule update --init`.
